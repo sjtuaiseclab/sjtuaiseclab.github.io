@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>徐馨悦 | 人工智能安全实验室·上海交通大学</title>
+    <link>https://sjtuaiseclab.github.io/author/%E5%BE%90%E9%A6%A8%E6%82%A6/</link>
+      <atom:link href="https://sjtuaiseclab.github.io/author/%E5%BE%90%E9%A6%A8%E6%82%A6/index.xml" rel="self" type="application/rss+xml" />
+    <description>徐馨悦</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Sat, 26 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://sjtuaiseclab.github.io/media/icon_hu_3fbc8cceab223c2b.png</url>
+      <title>徐馨悦</title>
+      <link>https://sjtuaiseclab.github.io/author/%E5%BE%90%E9%A6%A8%E6%82%A6/</link>
+    </image>
+    
+    <item>
+      <title>GuideBench: Benchmarking Domain-Oriented Guideline Following for LLM Agents</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2025-acl-diaolingxiao-guidebench-benchmarking-domain-oriented/</link>
+      <pubDate>Sat, 26 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2025-acl-diaolingxiao-guidebench-benchmarking-domain-oriented/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

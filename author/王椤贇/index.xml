@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>王椤贇 | 人工智能安全实验室·上海交通大学</title>
+    <link>https://sjtuaiseclab.github.io/author/%E7%8E%8B%E6%A4%A4%E8%B4%87/</link>
+      <atom:link href="https://sjtuaiseclab.github.io/author/%E7%8E%8B%E6%A4%A4%E8%B4%87/index.xml" rel="self" type="application/rss+xml" />
+    <description>王椤贇</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language>
+    <image>
+      <url>https://sjtuaiseclab.github.io/author/%E7%8E%8B%E6%A4%A4%E8%B4%87/avatar_hu_fa034f5e524eacc.jpg</url>
+      <title>王椤贇</title>
+      <link>https://sjtuaiseclab.github.io/author/%E7%8E%8B%E6%A4%A4%E8%B4%87/</link>
+    </image>
+    
+    <item>
+      <title>王椤贇</title>
+      <link>https://sjtuaiseclab.github.io/author/%E7%8E%8B%E6%A4%A4%E8%B4%87/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/author/%E7%8E%8B%E6%A4%A4%E8%B4%87/</guid>
+      <description>&lt;p&gt;王椤贇，上海交通大学网络安全空间学院硕士在读，在刘功申教授的指导下，当前主要研究方向为人工智能安全和工业控制安全。&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

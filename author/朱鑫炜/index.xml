@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>朱鑫炜 | 人工智能安全实验室·上海交通大学</title>
+    <link>https://sjtuaiseclab.github.io/author/%E6%9C%B1%E9%91%AB%E7%82%9C/</link>
+      <atom:link href="https://sjtuaiseclab.github.io/author/%E6%9C%B1%E9%91%AB%E7%82%9C/index.xml" rel="self" type="application/rss+xml" />
+    <description>朱鑫炜</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language>
+    <image>
+      <url>https://sjtuaiseclab.github.io/author/%E6%9C%B1%E9%91%AB%E7%82%9C/avatar_hu_50f98bff86a39956.jpg</url>
+      <title>朱鑫炜</title>
+      <link>https://sjtuaiseclab.github.io/author/%E6%9C%B1%E9%91%AB%E7%82%9C/</link>
+    </image>
+    
+    <item>
+      <title>朱鑫炜</title>
+      <link>https://sjtuaiseclab.github.io/author/%E6%9C%B1%E9%91%AB%E7%82%9C/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/author/%E6%9C%B1%E9%91%AB%E7%82%9C/</guid>
+      <description>&lt;p&gt;朱鑫炜，上海交通大学网络安全空间学院硕士在读，导师为黄林庆，主要研究方向为人工智能。&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
