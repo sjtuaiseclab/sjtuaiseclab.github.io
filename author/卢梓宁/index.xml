@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>卢梓宁 | 人工智能安全实验室·上海交通大学</title>
+    <link>https://sjtuaiseclab.github.io/author/%E5%8D%A2%E6%A2%93%E5%AE%81/</link>
+      <atom:link href="https://sjtuaiseclab.github.io/author/%E5%8D%A2%E6%A2%93%E5%AE%81/index.xml" rel="self" type="application/rss+xml" />
+    <description>卢梓宁</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language>
+    <image>
+      <url>https://sjtuaiseclab.github.io/author/%E5%8D%A2%E6%A2%93%E5%AE%81/avatar_hu_a761e32a71054212.jpg</url>
+      <title>卢梓宁</title>
+      <link>https://sjtuaiseclab.github.io/author/%E5%8D%A2%E6%A2%93%E5%AE%81/</link>
+    </image>
+    
+    <item>
+      <title>卢梓宁</title>
+      <link>https://sjtuaiseclab.github.io/author/%E5%8D%A2%E6%A2%93%E5%AE%81/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/author/%E5%8D%A2%E6%A2%93%E5%AE%81/</guid>
+      <description>&lt;p&gt;卢梓宁，上海交通大学网络空间安全学院硕士在读，导师为刘功申，主要研究方向为智能体及智能体安全&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

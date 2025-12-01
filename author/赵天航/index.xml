@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>赵天航 | 人工智能安全实验室·上海交通大学</title>
+    <link>https://sjtuaiseclab.github.io/author/%E8%B5%B5%E5%A4%A9%E8%88%AA/</link>
+      <atom:link href="https://sjtuaiseclab.github.io/author/%E8%B5%B5%E5%A4%A9%E8%88%AA/index.xml" rel="self" type="application/rss+xml" />
+    <description>赵天航</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language>
+    <image>
+      <url>https://sjtuaiseclab.github.io/author/%E8%B5%B5%E5%A4%A9%E8%88%AA/avatar_hu_b0af2688755e5a84.jpg</url>
+      <title>赵天航</title>
+      <link>https://sjtuaiseclab.github.io/author/%E8%B5%B5%E5%A4%A9%E8%88%AA/</link>
+    </image>
+    
+    <item>
+      <title>赵天航</title>
+      <link>https://sjtuaiseclab.github.io/author/%E8%B5%B5%E5%A4%A9%E8%88%AA/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/author/%E8%B5%B5%E5%A4%A9%E8%88%AA/</guid>
+      <description>&lt;p&gt;赵天航，上海交通大学网络安全空间学院硕士在读，导师为段苏峰，主要研究方向为自然语言处理。&lt;/p&gt;
+&lt;p&gt;曾获国家奖学金，绍裘奖学金，上海交通大学优秀学生干部等。&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

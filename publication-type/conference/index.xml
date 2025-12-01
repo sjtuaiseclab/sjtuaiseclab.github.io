@@ -5,12 +5,28 @@
     <link>https://sjtuaiseclab.github.io/publication-type/conference/</link>
       <atom:link href="https://sjtuaiseclab.github.io/publication-type/conference/index.xml" rel="self" type="application/rss+xml" />
     <description>Conference</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Sat, 26 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Wed, 19 Nov 2025 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://sjtuaiseclab.github.io/media/icon_hu_3fbc8cceab223c2b.png</url>
       <title>Conference</title>
       <link>https://sjtuaiseclab.github.io/publication-type/conference/</link>
     </image>
+    
+    <item>
+      <title>Bridging Crypto with ML-based Solvers: the SAT Formulation and Benchmarks</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2025-neurips-songxinhao-bridging-crypto-with-ml/</link>
+      <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2025-neurips-songxinhao-bridging-crypto-with-ml/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>GEM: Gaussian Embedding Modeling for Out-of-Distribution Detection in GUI Agents</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2026-aaai-wuzheng-gem-gaussian-embedding-modeling/</link>
+      <pubDate>Sat, 08 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2026-aaai-wuzheng-gem-gaussian-embedding-modeling/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>GuideBench: Benchmarking Domain-Oriented Guideline Following for LLM Agents</title>
@@ -57,6 +73,14 @@
       <link>https://sjtuaiseclab.github.io/publication/conference/2025-icassp-lifangqi-rethinking-the-fragility-and/</link>
       <pubDate>Sat, 24 May 2025 00:00:00 +0000</pubDate>
       <guid>https://sjtuaiseclab.github.io/publication/conference/2025-icassp-lifangqi-rethinking-the-fragility-and/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>ALIS: Aligned LLM Instruction Security Strategy for Unsafe Input Prompt</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2025-coling-songxinhao-alis-aligned-llm-instruction/</link>
+      <pubDate>Sun, 19 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2025-coling-songxinhao-alis-aligned-llm-instruction/</guid>
       <description></description>
     </item>
     

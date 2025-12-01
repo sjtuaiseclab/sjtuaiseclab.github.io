@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>李妍思 | 人工智能安全实验室·上海交通大学</title>
+    <link>https://sjtuaiseclab.github.io/author/%E6%9D%8E%E5%A6%8D%E6%80%9D/</link>
+      <atom:link href="https://sjtuaiseclab.github.io/author/%E6%9D%8E%E5%A6%8D%E6%80%9D/index.xml" rel="self" type="application/rss+xml" />
+    <description>李妍思</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language>
+    <image>
+      <url>https://sjtuaiseclab.github.io/author/%E6%9D%8E%E5%A6%8D%E6%80%9D/avatar_hu_98fecda970179fe9.png</url>
+      <title>李妍思</title>
+      <link>https://sjtuaiseclab.github.io/author/%E6%9D%8E%E5%A6%8D%E6%80%9D/</link>
+    </image>
+    
+    <item>
+      <title>李妍思</title>
+      <link>https://sjtuaiseclab.github.io/author/%E6%9D%8E%E5%A6%8D%E6%80%9D/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/author/%E6%9D%8E%E5%A6%8D%E6%80%9D/</guid>
+      <description>&lt;p&gt;李妍思，上海交通大学计算机学院博士在读，导师为张倬胜老师。
+本科曾获上海市优秀毕业生，三好学生，优秀团员及致远荣誉奖学金、本科生学业优秀奖学金等多项荣誉。&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

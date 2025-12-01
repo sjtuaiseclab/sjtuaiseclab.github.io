@@ -13,6 +13,30 @@
     </image>
     
     <item>
+      <title>Bridging Crypto with ML-based Solvers: the SAT Formulation and Benchmarks</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2025-neurips-songxinhao-bridging-crypto-with-ml/</link>
+      <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2025-neurips-songxinhao-bridging-crypto-with-ml/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>GEM: Gaussian Embedding Modeling for Out-of-Distribution Detection in GUI Agents</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2026-aaai-wuzheng-gem-gaussian-embedding-modeling/</link>
+      <pubDate>Sat, 08 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2026-aaai-wuzheng-gem-gaussian-embedding-modeling/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Octopus: A Robust and Privacy-Preserving Scheme for Compressed Gradients in Federated Learning</title>
+      <link>https://sjtuaiseclab.github.io/publication/journal/2025-tdsc-xiaoyuxuan-octopus-a-robust-and/</link>
+      <pubDate>Tue, 07 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/journal/2025-tdsc-xiaoyuxuan-octopus-a-robust-and/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>实验室团队在2025全球AI攻防挑战赛中荣获两项“最佳方案奖”</title>
       <link>https://sjtuaiseclab.github.io/event/ali-competition/</link>
       <pubDate>Wed, 10 Sep 2025 00:00:00 +0000</pubDate>
@@ -251,6 +275,14 @@
 
 此次会议展示了上海交通大学人工智能安全实验室在智能信号处理领域的扎实研究基础和持续创新能力，同时加深了与全球同行的学术交流与合作。&lt;/p&gt;
 </description>
+    </item>
+    
+    <item>
+      <title>ALIS: Aligned LLM Instruction Security Strategy for Unsafe Input Prompt</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2025-coling-songxinhao-alis-aligned-llm-instruction/</link>
+      <pubDate>Sun, 19 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2025-coling-songxinhao-alis-aligned-llm-instruction/</guid>
+      <description></description>
     </item>
     
     <item>

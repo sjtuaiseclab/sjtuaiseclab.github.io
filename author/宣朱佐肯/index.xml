@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>宣朱佐肯 | 人工智能安全实验室·上海交通大学</title>
+    <link>https://sjtuaiseclab.github.io/author/%E5%AE%A3%E6%9C%B1%E4%BD%90%E8%82%AF/</link>
+      <atom:link href="https://sjtuaiseclab.github.io/author/%E5%AE%A3%E6%9C%B1%E4%BD%90%E8%82%AF/index.xml" rel="self" type="application/rss+xml" />
+    <description>宣朱佐肯</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language>
+    <image>
+      <url>https://sjtuaiseclab.github.io/author/%E5%AE%A3%E6%9C%B1%E4%BD%90%E8%82%AF/avatar_hu_fa21589354184408.jpg</url>
+      <title>宣朱佐肯</title>
+      <link>https://sjtuaiseclab.github.io/author/%E5%AE%A3%E6%9C%B1%E4%BD%90%E8%82%AF/</link>
+    </image>
+    
+    <item>
+      <title>宣朱佐肯</title>
+      <link>https://sjtuaiseclab.github.io/author/%E5%AE%A3%E6%9C%B1%E4%BD%90%E8%82%AF/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/author/%E5%AE%A3%E6%9C%B1%E4%BD%90%E8%82%AF/</guid>
+      <description>&lt;p&gt;宣朱佐肯，上海交通大学计算机学院硕士在读，导师为张倬胜，主要研究方向为人工智能。&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

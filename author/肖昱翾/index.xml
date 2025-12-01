@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>肖昱翾 | 人工智能安全实验室·上海交通大学</title>
+    <link>https://sjtuaiseclab.github.io/author/%E8%82%96%E6%98%B1%E7%BF%BE/</link>
+      <atom:link href="https://sjtuaiseclab.github.io/author/%E8%82%96%E6%98%B1%E7%BF%BE/index.xml" rel="self" type="application/rss+xml" />
+    <description>肖昱翾</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Tue, 07 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://sjtuaiseclab.github.io/author/%E8%82%96%E6%98%B1%E7%BF%BE/avatar_hu_b57b837fc59859c7.jpg</url>
+      <title>肖昱翾</title>
+      <link>https://sjtuaiseclab.github.io/author/%E8%82%96%E6%98%B1%E7%BF%BE/</link>
+    </image>
+    
+    <item>
+      <title>Octopus: A Robust and Privacy-Preserving Scheme for Compressed Gradients in Federated Learning</title>
+      <link>https://sjtuaiseclab.github.io/publication/journal/2025-tdsc-xiaoyuxuan-octopus-a-robust-and/</link>
+      <pubDate>Tue, 07 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/journal/2025-tdsc-xiaoyuxuan-octopus-a-robust-and/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>肖昱翾</title>
+      <link>https://sjtuaiseclab.github.io/author/%E8%82%96%E6%98%B1%E7%BF%BE/</link>
+      <pubDate>Tue, 07 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/author/%E8%82%96%E6%98%B1%E7%BF%BE/</guid>
+      <description>&lt;p&gt;肖昱翾，上海交通大学国际与公共事务学院博士研究生，在刘功申教授的指导下，当前主要研究方向为人工智能安全与隐私保护。曾获得西安电子科技大学研究生一等奖学金、二等奖学金。&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

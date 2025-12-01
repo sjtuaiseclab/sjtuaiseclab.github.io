@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>宋鑫浩 | 人工智能安全实验室·上海交通大学</title>
+    <link>https://sjtuaiseclab.github.io/author/%E5%AE%8B%E9%91%AB%E6%B5%A9/</link>
+      <atom:link href="https://sjtuaiseclab.github.io/author/%E5%AE%8B%E9%91%AB%E6%B5%A9/index.xml" rel="self" type="application/rss+xml" />
+    <description>宋鑫浩</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Wed, 19 Nov 2025 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://sjtuaiseclab.github.io/author/%E5%AE%8B%E9%91%AB%E6%B5%A9/avatar_hu_fae46d26f2d06e68.jpg</url>
+      <title>宋鑫浩</title>
+      <link>https://sjtuaiseclab.github.io/author/%E5%AE%8B%E9%91%AB%E6%B5%A9/</link>
+    </image>
+    
+    <item>
+      <title>Bridging Crypto with ML-based Solvers: the SAT Formulation and Benchmarks</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2025-neurips-songxinhao-bridging-crypto-with-ml/</link>
+      <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2025-neurips-songxinhao-bridging-crypto-with-ml/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>宋鑫浩</title>
+      <link>https://sjtuaiseclab.github.io/author/%E5%AE%8B%E9%91%AB%E6%B5%A9/</link>
+      <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/author/%E5%AE%8B%E9%91%AB%E6%B5%A9/</guid>
+      <description>&lt;p&gt;宋鑫浩，上海交通大学网络安全空间学院博士在读，导师为刘功申教授，主要研究方向为人工智能安全，智能体安全和智能体强化学习。曾获上海交通大学致远荣誉奖学金等。&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>ALIS: Aligned LLM Instruction Security Strategy for Unsafe Input Prompt</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2025-coling-songxinhao-alis-aligned-llm-instruction/</link>
+      <pubDate>Sun, 19 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2025-coling-songxinhao-alis-aligned-llm-instruction/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

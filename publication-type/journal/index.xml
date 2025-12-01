@@ -5,12 +5,20 @@
     <link>https://sjtuaiseclab.github.io/publication-type/journal/</link>
       <atom:link href="https://sjtuaiseclab.github.io/publication-type/journal/index.xml" rel="self" type="application/rss+xml" />
     <description>Journal</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Mon, 27 May 2024 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Tue, 07 Oct 2025 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://sjtuaiseclab.github.io/media/icon_hu_3fbc8cceab223c2b.png</url>
       <title>Journal</title>
       <link>https://sjtuaiseclab.github.io/publication-type/journal/</link>
     </image>
+    
+    <item>
+      <title>Octopus: A Robust and Privacy-Preserving Scheme for Compressed Gradients in Federated Learning</title>
+      <link>https://sjtuaiseclab.github.io/publication/journal/2025-tdsc-xiaoyuxuan-octopus-a-robust-and/</link>
+      <pubDate>Tue, 07 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/journal/2025-tdsc-xiaoyuxuan-octopus-a-robust-and/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Lip Feature Disentanglement for Visual Speaker Authentication in Natural Scenes</title>
