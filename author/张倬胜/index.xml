@@ -5,12 +5,20 @@
     <link>https://sjtuaiseclab.github.io/author/%E5%BC%A0%E5%80%AC%E8%83%9C/</link>
       <atom:link href="https://sjtuaiseclab.github.io/author/%E5%BC%A0%E5%80%AC%E8%83%9C/index.xml" rel="self" type="application/rss+xml" />
     <description>张倬胜</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Sat, 08 Nov 2025 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Tue, 07 Apr 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://sjtuaiseclab.github.io/author/%E5%BC%A0%E5%80%AC%E8%83%9C/avatar_hu_1ea7a206b9f42a9.png</url>
+      <url>https://sjtuaiseclab.github.io/author/%E5%BC%A0%E5%80%AC%E8%83%9C/avatar_hu_605013d93b956fd.png</url>
       <title>张倬胜</title>
       <link>https://sjtuaiseclab.github.io/author/%E5%BC%A0%E5%80%AC%E8%83%9C/</link>
     </image>
+    
+    <item>
+      <title>Agent-Dice: Disentangling Knowledge Updates via Geometric Consensus for Agent Continual Learning</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2026-acl-wuzheng-agent-dice-disentangling-knowledge/</link>
+      <pubDate>Tue, 07 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2026-acl-wuzheng-agent-dice-disentangling-knowledge/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>GEM: Gaussian Embedding Modeling for Out-of-Distribution Detection in GUI Agents</title>
@@ -25,6 +33,14 @@
       <link>https://sjtuaiseclab.github.io/publication/conference/2025-acl-diaolingxiao-guidebench-benchmarking-domain-oriented/</link>
       <pubDate>Sat, 26 Jul 2025 00:00:00 +0000</pubDate>
       <guid>https://sjtuaiseclab.github.io/publication/conference/2025-acl-diaolingxiao-guidebench-benchmarking-domain-oriented/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Gracefully Filtering Backdoor Samples for Generative Large Language Models without Retraining</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2025-coling-wuzongru-gracefully-filtering-backdoor-samples/</link>
+      <pubDate>Mon, 20 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2025-coling-wuzongru-gracefully-filtering-backdoor-samples/</guid>
       <description></description>
     </item>
     

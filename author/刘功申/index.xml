@@ -5,12 +5,20 @@
     <link>https://sjtuaiseclab.github.io/author/%E5%88%98%E5%8A%9F%E7%94%B3/</link>
       <atom:link href="https://sjtuaiseclab.github.io/author/%E5%88%98%E5%8A%9F%E7%94%B3/index.xml" rel="self" type="application/rss+xml" />
     <description>刘功申</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Sun, 19 Jan 2025 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Mon, 20 Jan 2025 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://sjtuaiseclab.github.io/author/%E5%88%98%E5%8A%9F%E7%94%B3/avatar_hu_806066111211d0a2.jpg</url>
+      <url>https://sjtuaiseclab.github.io/author/%E5%88%98%E5%8A%9F%E7%94%B3/avatar_hu_7ddb8d4eeffe9db7.jpg</url>
       <title>刘功申</title>
       <link>https://sjtuaiseclab.github.io/author/%E5%88%98%E5%8A%9F%E7%94%B3/</link>
     </image>
+    
+    <item>
+      <title>Gracefully Filtering Backdoor Samples for Generative Large Language Models without Retraining</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2025-coling-wuzongru-gracefully-filtering-backdoor-samples/</link>
+      <pubDate>Mon, 20 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2025-coling-wuzongru-gracefully-filtering-backdoor-samples/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>ALIS: Aligned LLM Instruction Security Strategy for Unsafe Input Prompt</title>

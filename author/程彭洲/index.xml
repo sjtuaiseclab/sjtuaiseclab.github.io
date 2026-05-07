@@ -7,7 +7,7 @@
     <description>程彭洲</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Sat, 08 Nov 2025 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://sjtuaiseclab.github.io/author/%E7%A8%8B%E5%BD%AD%E6%B4%B2/avatar_hu_c818ad807ceda511.png</url>
+      <url>https://sjtuaiseclab.github.io/author/%E7%A8%8B%E5%BD%AD%E6%B4%B2/avatar_hu_8385e8fbe1695be7.png</url>
       <title>程彭洲</title>
       <link>https://sjtuaiseclab.github.io/author/%E7%A8%8B%E5%BD%AD%E6%B4%B2/</link>
     </image>
@@ -28,6 +28,14 @@
       <description>&lt;p&gt;程彭洲，上海交通大学网络安全空间学院博士在读，导师为刘功申，主要研究方向为人工智能安全，自然语言处理，网络安全，入侵检测。&lt;/p&gt;
 &lt;p&gt;曾获得硕士研究生国家奖学金、上海交通大学树堂奖学金等荣誉，担任IJTS, TITS, TVT等期刊会议审稿人。&lt;/p&gt;
 </description>
+    </item>
+    
+    <item>
+      <title>Gracefully Filtering Backdoor Samples for Generative Large Language Models without Retraining</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2025-coling-wuzongru-gracefully-filtering-backdoor-samples/</link>
+      <pubDate>Mon, 20 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2025-coling-wuzongru-gracefully-filtering-backdoor-samples/</guid>
+      <description></description>
     </item>
     
     <item>

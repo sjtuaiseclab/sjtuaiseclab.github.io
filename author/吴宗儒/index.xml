@@ -7,7 +7,7 @@
     <description>吴宗儒</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Sat, 08 Nov 2025 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://sjtuaiseclab.github.io/author/%E5%90%B4%E5%AE%97%E5%84%92/avatar_hu_d47d9e46cf334d0c.png</url>
+      <url>https://sjtuaiseclab.github.io/author/%E5%90%B4%E5%AE%97%E5%84%92/avatar_hu_3e4209713a23050b.png</url>
       <title>吴宗儒</title>
       <link>https://sjtuaiseclab.github.io/author/%E5%90%B4%E5%AE%97%E5%84%92/</link>
     </image>
@@ -25,9 +25,17 @@
       <link>https://sjtuaiseclab.github.io/author/%E5%90%B4%E5%AE%97%E5%84%92/</link>
       <pubDate>Sat, 08 Nov 2025 00:00:00 +0000</pubDate>
       <guid>https://sjtuaiseclab.github.io/author/%E5%90%B4%E5%AE%97%E5%84%92/</guid>
-      <description>&lt;p&gt;吴宗儒，上海交通大学网络安全空间学院博士在读，导师为刘功申，主要研究方向为自然语言处理，人工智能安全，后门攻击与防御。&lt;/p&gt;
-&lt;p&gt;曾担任操作系统原理课程助教。曾获上海交通大学三好学生。担任ARR审稿人。&lt;/p&gt;
+      <description>&lt;p&gt;吴宗儒，&lt;a href=&#34;https://zrw00.github.io/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;个人主页&lt;/a&gt;，上海交通大学网络安全空间学院博士在读，导师为刘功申教授、张倬胜长聘教轨助理教授。主要研究方向为大模型智能体、大模型安全等。&lt;/p&gt;
+&lt;p&gt;曾获上海交通大学“一流网安”奖学金、上海交通大学三好学生等荣誉。担任ACL、ICLR、ICML、ACM MM、NAACL、EMNLP、CHI、IJCNN等会议审稿人，以及Pattern Recognition, Neurocomputing等期刊的审稿人。曾担任担任上海交通大学《操作系统》课程助教（2024 春、2025 春）。&lt;/p&gt;
 </description>
+    </item>
+    
+    <item>
+      <title>Gracefully Filtering Backdoor Samples for Generative Large Language Models without Retraining</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2025-coling-wuzongru-gracefully-filtering-backdoor-samples/</link>
+      <pubDate>Mon, 20 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2025-coling-wuzongru-gracefully-filtering-backdoor-samples/</guid>
+      <description></description>
     </item>
     
     <item>

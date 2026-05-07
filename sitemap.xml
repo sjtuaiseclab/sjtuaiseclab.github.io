@@ -2,23 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://sjtuaiseclab.github.io/authors/</loc>
-    <lastmod>2025-11-19T00:00:00+00:00</lastmod>
+    <loc>https://sjtuaiseclab.github.io/publication/conference/2026-acl-wuzheng-agent-dice-disentangling-knowledge/</loc>
+    <lastmod>2026-04-07T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://sjtuaiseclab.github.io/publication/conference/2025-neurips-songxinhao-bridging-crypto-with-ml/</loc>
-    <lastmod>2025-11-19T00:00:00+00:00</lastmod>
+    <loc>https://sjtuaiseclab.github.io/authors/</loc>
+    <lastmod>2026-04-07T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://sjtuaiseclab.github.io/publication-type/conference/</loc>
-    <lastmod>2025-11-19T00:00:00+00:00</lastmod>
+    <lastmod>2026-04-07T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://sjtuaiseclab.github.io/publication_types/</loc>
-    <lastmod>2025-11-19T00:00:00+00:00</lastmod>
+    <lastmod>2026-04-07T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://sjtuaiseclab.github.io/publication/</loc>
+    <lastmod>2026-04-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://sjtuaiseclab.github.io/author/%E6%9D%8E%E5%A6%8D%E6%80%9D/</loc>
+    <lastmod>2026-04-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://sjtuaiseclab.github.io/author/%E5%90%B4%E9%93%AE/</loc>
+    <lastmod>2026-04-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://sjtuaiseclab.github.io/author/%E5%BC%A0%E5%80%AC%E8%83%9C/</loc>
+    <lastmod>2026-04-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://sjtuaiseclab.github.io/publication/conference/2025-neurips-songxinhao-bridging-crypto-with-ml/</loc>
     <lastmod>2025-11-19T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
@@ -38,15 +54,7 @@
     <lastmod>2025-11-08T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://sjtuaiseclab.github.io/author/%E5%90%B4%E9%93%AE/</loc>
-    <lastmod>2025-11-08T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>https://sjtuaiseclab.github.io/author/%E5%90%B4%E5%AE%97%E5%84%92/</loc>
-    <lastmod>2025-11-08T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://sjtuaiseclab.github.io/author/%E5%BC%A0%E5%80%AC%E8%83%9C/</loc>
     <lastmod>2025-11-08T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
@@ -154,15 +162,23 @@
     <lastmod>2025-05-23T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
+    <loc>https://sjtuaiseclab.github.io/publication/conference/2025-coling-wuzongru-gracefully-filtering-backdoor-samples/</loc>
+    <lastmod>2025-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://sjtuaiseclab.github.io/author/%E6%96%B9%E5%B2%AD%E6%B0%B8/</loc>
+    <lastmod>2025-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://sjtuaiseclab.github.io/author/%E5%88%98%E5%8A%9F%E7%94%B3/</loc>
+    <lastmod>2025-01-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>https://sjtuaiseclab.github.io/publication/conference/2025-coling-songxinhao-alis-aligned-llm-instruction/</loc>
     <lastmod>2025-01-19T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://sjtuaiseclab.github.io/author/%E6%AE%B5%E8%8B%8F%E5%B3%B0/</loc>
-    <lastmod>2025-01-19T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://sjtuaiseclab.github.io/author/%E5%88%98%E5%8A%9F%E7%94%B3/</loc>
     <lastmod>2025-01-19T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
@@ -203,10 +219,6 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://sjtuaiseclab.github.io/publication/conference/2024-icassp-fanglingyong-multi-grained-multimodal-interaction/</loc>
-    <lastmod>2024-03-10T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://sjtuaiseclab.github.io/author/%E6%96%B9%E5%B2%AD%E6%B0%B8/</loc>
     <lastmod>2024-03-10T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
@@ -383,9 +395,6 @@
     <loc>https://sjtuaiseclab.github.io/author/%E6%9D%8E%E7%A7%AF%E6%A0%8B/</loc>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://sjtuaiseclab.github.io/author/%E6%9D%8E%E5%A6%8D%E6%80%9D/</loc>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>https://sjtuaiseclab.github.io/author/%E5%8D%A2%E6%A2%93%E5%AE%81/</loc>
     <changefreq>weekly</changefreq>
   </url><url>
@@ -405,6 +414,9 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://sjtuaiseclab.github.io/author/%E7%8E%8B%E6%96%B0%E5%BF%A0/</loc>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://sjtuaiseclab.github.io/author/%E5%90%B4%E9%93%AE/</loc>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://sjtuaiseclab.github.io/author/%E8%B0%A2%E6%B8%8A%E5%8D%9A/</loc>
