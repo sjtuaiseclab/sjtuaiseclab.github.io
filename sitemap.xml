@@ -34,6 +34,18 @@
     <lastmod>2026-04-07T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
+    <loc>https://sjtuaiseclab.github.io/publication/conference/2026-aaai-yanzihe-an-llm-based-quantitative-framework/</loc>
+    <lastmod>2026-03-14T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://sjtuaiseclab.github.io/author/%E9%97%AB%E5%AD%90%E8%B5%AB/</loc>
+    <lastmod>2026-03-14T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://sjtuaiseclab.github.io/publication/conference/2026-cvpr-yanzihe-lasm-layer-wise-scaling-mechanism/</loc>
+    <lastmod>2026-02-21T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>https://sjtuaiseclab.github.io/publication/conference/2025-neurips-songxinhao-bridging-crypto-with-ml/</loc>
     <lastmod>2025-11-19T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -208,6 +220,10 @@
   </url><url>
     <loc>https://sjtuaiseclab.github.io/author/%E9%9E%A0%E5%A4%A9%E6%9D%B0/</loc>
     <lastmod>2024-05-20T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://sjtuaiseclab.github.io/publication/journal/2024-iotj-yanzihe-attribute-based-access-control-scheme/</loc>
+    <lastmod>2024-04-10T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://sjtuaiseclab.github.io/publication/journal/2024-cjc-a-review-of-probe/</loc>
@@ -414,9 +430,6 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://sjtuaiseclab.github.io/author/%E7%8E%8B%E6%96%B0%E5%BF%A0/</loc>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://sjtuaiseclab.github.io/author/%E5%90%B4%E9%93%AE/</loc>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://sjtuaiseclab.github.io/author/%E8%B0%A2%E6%B8%8A%E5%8D%9A/</loc>

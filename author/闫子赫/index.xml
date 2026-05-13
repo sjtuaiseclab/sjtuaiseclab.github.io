@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>闫子赫 | 人工智能安全实验室·上海交通大学</title>
+    <link>https://sjtuaiseclab.github.io/author/%E9%97%AB%E5%AD%90%E8%B5%AB/</link>
+      <atom:link href="https://sjtuaiseclab.github.io/author/%E9%97%AB%E5%AD%90%E8%B5%AB/index.xml" rel="self" type="application/rss+xml" />
+    <description>闫子赫</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>zh</language><lastBuildDate>Sat, 14 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://sjtuaiseclab.github.io/author/%E9%97%AB%E5%AD%90%E8%B5%AB/avatar_hu_143eff1788db7ed2.jpg</url>
+      <title>闫子赫</title>
+      <link>https://sjtuaiseclab.github.io/author/%E9%97%AB%E5%AD%90%E8%B5%AB/</link>
+    </image>
+    
+    <item>
+      <title>An LLM-based Quantitative Framework for Evaluating High-Stealthy Backdoor Risks in OSS Supply Chains</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2026-aaai-yanzihe-an-llm-based-quantitative-framework/</link>
+      <pubDate>Sat, 14 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2026-aaai-yanzihe-an-llm-based-quantitative-framework/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>闫子赫</title>
+      <link>https://sjtuaiseclab.github.io/author/%E9%97%AB%E5%AD%90%E8%B5%AB/</link>
+      <pubDate>Sat, 14 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/author/%E9%97%AB%E5%AD%90%E8%B5%AB/</guid>
+      <description>&lt;p&gt;闫子赫，上海交通大学计算机学院博士生，导师为张倬胜助理教授，主要研究方向为多模态智能体安全，大语言模型可解释性，工业智能体安全。&lt;/p&gt;
+&lt;p&gt;现任博士生智能软件与系统安全党支部书记，入选2026年上海交通大学“舵手计划”，曾获第七届、第八届全国密码学竞赛三等奖&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Lasm: Layer-wise Scaling Mechanism for Defending Pop-up Attack on GUI Agents</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2026-cvpr-yanzihe-lasm-layer-wise-scaling-mechanism/</link>
+      <pubDate>Sat, 21 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2026-cvpr-yanzihe-lasm-layer-wise-scaling-mechanism/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Attribute-Based Access Control Scheme for Secure Identity Resolution in Prognostics and Health Management</title>
+      <link>https://sjtuaiseclab.github.io/publication/journal/2024-iotj-yanzihe-attribute-based-access-control-scheme/</link>
+      <pubDate>Wed, 10 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/journal/2024-iotj-yanzihe-attribute-based-access-control-scheme/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

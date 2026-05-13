@@ -21,6 +21,22 @@
     </item>
     
     <item>
+      <title>An LLM-based Quantitative Framework for Evaluating High-Stealthy Backdoor Risks in OSS Supply Chains</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2026-aaai-yanzihe-an-llm-based-quantitative-framework/</link>
+      <pubDate>Sat, 14 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2026-aaai-yanzihe-an-llm-based-quantitative-framework/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Lasm: Layer-wise Scaling Mechanism for Defending Pop-up Attack on GUI Agents</title>
+      <link>https://sjtuaiseclab.github.io/publication/conference/2026-cvpr-yanzihe-lasm-layer-wise-scaling-mechanism/</link>
+      <pubDate>Sat, 21 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/conference/2026-cvpr-yanzihe-lasm-layer-wise-scaling-mechanism/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Bridging Crypto with ML-based Solvers: the SAT Formulation and Benchmarks</title>
       <link>https://sjtuaiseclab.github.io/publication/conference/2025-neurips-songxinhao-bridging-crypto-with-ml/</link>
       <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
@@ -334,6 +350,14 @@
     </item>
     
     <item>
+      <title>Attribute-Based Access Control Scheme for Secure Identity Resolution in Prognostics and Health Management</title>
+      <link>https://sjtuaiseclab.github.io/publication/journal/2024-iotj-yanzihe-attribute-based-access-control-scheme/</link>
+      <pubDate>Wed, 10 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>https://sjtuaiseclab.github.io/publication/journal/2024-iotj-yanzihe-attribute-based-access-control-scheme/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>自然语言处理中的探针可解释方法综述</title>
       <link>https://sjtuaiseclab.github.io/publication/journal/2024-cjc-a-review-of-probe/</link>
       <pubDate>Mon, 01 Apr 2024 00:00:00 +0000</pubDate>
@@ -559,16 +583,6 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://sjtuaiseclab.github.io/admin/config.yml</guid>
       <description></description>
-    </item>
-    
-    <item>
-      <title>吴铮</title>
-      <link>https://sjtuaiseclab.github.io/author/%E5%90%B4%E9%93%AE/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://sjtuaiseclab.github.io/author/%E5%90%B4%E9%93%AE/</guid>
-      <description>&lt;p&gt;吴铮，上海交通大学计算机学院一年级硕士生，导师为张倬胜助理教授，主要研究方向为自然语言处理、(多模态)大模型和GUI智能体。&lt;/p&gt;
-&lt;p&gt;曾获上海交通大学优异学士论文(TOP 1%)、2022年国家奖学金、2024年国家奖学金、上海交通大学A等学业奖学金等。详见个人主页：https://wuzheng02.github.io/&lt;/p&gt;
-</description>
     </item>
     
   </channel>
