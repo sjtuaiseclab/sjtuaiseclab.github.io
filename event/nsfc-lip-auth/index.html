@@ -360,7 +360,7 @@
 <meta property="og:site_name" content="人工智能安全实验室·上海交通大学" />
 <meta property="og:url" content="https://sjtuaiseclab.github.io/event/nsfc-lip-auth/" />
 <meta property="og:title" content="国家自然科学基金面上项目：抵御深度伪造攻击的唇语特征活体检测与身份认证技术研究 | 人工智能安全实验室·上海交通大学" />
-<meta property="og:description" content="上海交通大学人工智能安全实验室承担的国家自然科学基金面上项目，提出基于视位级动态唇印的音视频双因子身份认证系统 Vox&Lip，有效抵御换脸、语音克隆与拼接重放攻击，自然人认证 HTER 低至 1.58%。" /><meta property="og:image" content="https://sjtuaiseclab.github.io/event/nsfc-lip-auth/architecture.png" /><meta property="og:locale" content="zh" />
+<meta property="og:description" content="上海交通大学人工智能安全实验室承担的国家自然科学基金面上项目，提出基于视位级动态唇印的验证码可拓展身份认证系统，仅凭唇部动态特征实现活体检测与身份认证，有效抵御换脸、唇同步伪造与拼接重放攻击，自然人认证 HTER 低至 0.6%。" /><meta property="og:image" content="https://sjtuaiseclab.github.io/event/nsfc-lip-auth/visual-pipeline.png" /><meta property="og:locale" content="zh" />
 
   
     <meta
@@ -396,7 +396,7 @@
 
 
   "image": [
-    "https://sjtuaiseclab.github.io/event/nsfc-lip-auth/architecture.png"
+    "https://sjtuaiseclab.github.io/event/nsfc-lip-auth/visual-pipeline.png"
   ],
 
   "startDate": "2026-12-25T00:00:00Z",
@@ -407,7 +407,7 @@
     "name": "王士林"
   },
 
-  "description": "上海交通大学人工智能安全实验室承担的国家自然科学基金面上项目，提出基于视位级动态唇印的音视频双因子身份认证系统 Vox&Lip，有效抵御换脸、语音克隆与拼接重放攻击，自然人认证 HTER 低至 1.58%。"
+  "description": "上海交通大学人工智能安全实验室承担的国家自然科学基金面上项目，提出基于视位级动态唇印的验证码可拓展身份认证系统，仅凭唇部动态特征实现活体检测与身份认证，有效抵御换脸、唇同步伪造与拼接重放攻击，自然人认证 HTER 低至 0.6%。"
 }
 </script>
 
@@ -807,8 +807,8 @@
 
 <div class="article-header article-container featured-image-wrapper mt-4 mb-4" style="max-width: 900px; max-height: 560px;">
   <div style="position: relative">
-    <img src="/event/nsfc-lip-auth/architecture.png" width="1200" height="674" alt="Vox&Lip 系统整体架构" class="featured-image">
-    <span class="article-header-caption">Vox&amp;Lip 音视频双因子身份认证系统整体架构</span>
+    <img src="/event/nsfc-lip-auth/visual-pipeline.png" width="1200" height="674" alt="动态唇印身份认证系统整体流程" class="featured-image">
+    <span class="article-header-caption">验证码可拓展的动态唇印身份认证系统整体流程</span>
   </div>
 </div>
 
@@ -872,7 +872,7 @@
 
     <div class="article-style">
       <h2>项目背景</h2>
-<p>随着生成式人工智能技术的迅猛发展，深度伪造工具使得人脸替换和唇同步伪造的门槛大幅降低，传统基于静态人脸特征的认证系统面临前所未有的安全威胁。2025年，央视报道了一起典型的AI换脸盗刷案件——攻击者利用受害者在社交平台公开的照片和视频生成动态人脸，通过注入攻击绕过某银行App的人脸识别认证系统，在受害人毫不知情的情况下完成大额转账。传统基于静态人脸或声纹的单模态生物特征认证，在深度伪造攻击面前已愈发脆弱。</p>
+<p>随着生成式人工智能技术的迅猛发展，深度伪造工具使得人脸替换和唇同步伪造的门槛大幅降低，传统基于静态人脸特征的认证系统面临前所未有的安全威胁。2025年，央视报道了一起典型的AI换脸盗刷案件——攻击者利用受害者在社交平台公开的照片和视频生成动态人脸，通过注入攻击绕过某银行App的人脸识别认证系统，在受害人毫不知情的情况下完成大额转账。传统基于静态人脸的单模态生物特征认证，在深度伪造攻击面前已愈发脆弱。</p>
 <p>
 
 
@@ -891,11 +891,11 @@
   </div>
   <figcaption class="figure-caption text-center">央视报道的AI换脸盗刷案件</figcaption></figure>
 </p>
-<p>具体而言，现有身份认证体系面临三重困境：其一，以生成对抗网络和扩散模型为代表的 DeepFake 技术彻底拉低了多媒体伪造的门槛，嘴唇同步类伪造视频能够完美保留目标人物的面部特征，并可根据任意输入音频生成高度逼真且音画严格对齐的讲话视频；其二，动态交互验证所依赖的验证码库规模极为有限，低随机熵使验证码空间高度可预测，攻击者仅凭预先录制或截获的少量用户视频，即可对合法片段进行拼接重放；其三，单因子认证在复杂环境下性能脆弱——纯音频认证在嘈杂场景中信噪比骤降，纯视觉认证则对暗光、逆光、遮挡等条件高度敏感，且单一模态意味着系统存在明确的单点破绽。</p>
+<p>具体而言，现有身份认证体系面临三重困境：其一，以生成对抗网络和扩散模型为代表的 DeepFake 技术彻底拉低了多媒体伪造的门槛，嘴唇同步类伪造视频能够完美保留目标人物的面部特征，并可根据任意输入音频生成高度逼真且音画严格对齐的讲话视频；其二，动态交互验证所依赖的验证码库规模极为有限，低随机熵使验证码空间高度可预测，攻击者仅凭预先录制或截获的少量用户视频，即可对合法片段进行拼接重放；其三，单因子认证在复杂环境下性能脆弱——传统静态人脸认证对暗光、逆光、遮挡等条件高度敏感，且单一模态意味着系统存在明确的单点破绽。</p>
 <p>针对上述问题，本项目通过引入描述用户嘴唇区域及其运动规律的唇语特征，刻画自然人后天形成的讲话风格和习惯，进而同时完成活体检测和身份认证任务，提高认证系统的安全性。项目主要研究工作包含三个方面：（1）自然场景下准确、鲁棒的唇部图像分割技术；（2）语义/身份相关的唇语特征分析与解耦技术；（3）抵御深度伪造攻击、基于唇语特征的活体检测与身份认证技术。</p>
 
-<h2>Vox&amp;Lip 系统设计</h2>
-<p>基于本项目的研究积累，实验室团队构建了「Vox&amp;Lip：验证码可拓展的音视频双因子身份认证系统」，获第十九届全国大学生信息安全竞赛（作品赛）暨第三届“长城杯”网数智安全大赛（作品赛）自由赛道奖项。系统借鉴将视位（Viseme）——音素在视觉层面的对应概念——作为说话人认证基本分析单元的思路，把嘴唇运动图像序列切分为带有语义标签的双视位片段（动态唇印），从而捕捉个体在特定发音过渡上的独特唇部运动习惯。整体设计遵循“一次注册、持续可用”的核心理念：用户初次使用时仅需录制少量验证码视频完成身份模板注册，此后系统可在不要求补充录制、不重新训练模型的前提下，持续动态生成全新的验证码，每一次认证均构成一组不可预测的“一次性密码”。</p>
+<h2>系统设计</h2>
+<p>基于本项目的研究积累，实验室团队构建了验证码可拓展的唇语身份认证系统，获第十九届全国大学生信息安全竞赛（作品赛）暨第三届“长城杯”网数智安全大赛（作品赛）自由赛道奖项。系统借鉴将视位（Viseme）——音素在视觉层面的对应概念——作为说话人认证基本分析单元的思路，把嘴唇运动图像序列切分为带有语义标签的双视位片段（动态唇印），从而捕捉个体在特定发音过渡上的独特唇部运动习惯。整体设计遵循“一次注册、持续可用”的核心理念：用户初次使用时仅需录制少量验证码视频完成身份模板注册，此后系统可在不要求补充录制、不重新训练模型的前提下，持续动态生成全新的验证码，每一次认证均构成一组不可预测的“一次性密码”。</p>
 <p>
 
 
@@ -914,8 +914,8 @@
   </div>
   <figcaption class="figure-caption text-center">视觉分支整体流程</figcaption></figure>
 </p>
-<p>注册阶段负责将用户的全部身份判别信息浓缩为一份轻量化的数字凭证，输出仅包含三部分：VIP Token（固定维度身份向量）、声纹嵌入向量（256维）与高敏视位字典，总存储开销不足 10 KB。验证阶段则是系统与潜在攻击者对抗的核心环节：系统从用户的高敏视位字典中随机选取若干双视位组合，结合大语言模型实时生成包含这些唇印的自然语言语句作为随机验证码；用户朗读后，视觉、声纹与时序一致性三路判据并行运算，最终经自适应融合输出认证决策。</p>
-<p>在视觉支路，系统利用 Dlib 面部关键点检测从全脸图像中精确裁剪出唇部区域（112×112 像素），随后由多层动态增强编码器（MD-Encoder）通过步长 1/2/4 帧的三层级帧间差分策略提取唇部动态特征，覆盖从瞬时爆破音到慢速下颌运动的完整动态特征层次；视觉强制对齐器（PM-VFA）借助多任务学习（帧级视位分类、边界判定与静音感知文本预测三项子任务联合优化），在音频质量高时借助音视频联合对齐、音频不佳时仅依靠视觉独立分割，实现视频帧与视位标签的高精度时序对齐。</p>
+<p>注册阶段负责将用户的全部身份判别信息浓缩为一份轻量化的数字凭证，输出仅包含两部分：VIP Token（固定维度身份向量）与高敏视位字典，总存储开销不足 10 KB。验证阶段则是系统与潜在攻击者对抗的核心环节：系统从用户的高敏视位字典中随机选取若干双视位组合，结合大语言模型实时生成包含这些唇印的自然语言语句作为随机验证码；用户朗读后，唇印身份匹配与内容一致性校验双路判据并行运算，最终融合输出认证决策。</p>
+<p>在视觉支路，系统利用 Dlib 面部关键点检测从全脸图像中精确裁剪出唇部区域（112×112 像素），随后由多层动态增强编码器（MD-Encoder）通过步长 1/2/4 帧的三层级帧间差分策略提取唇部动态特征，覆盖从瞬时爆破音到慢速下颌运动的完整动态特征层次；视觉强制对齐器（PM-VFA）借助多任务学习（帧级视位分类、边界判定与静音感知文本预测三项子任务联合优化），在复杂光照条件下实现视频帧与视位标签的高精度时序对齐。</p>
 <p>
 
 
@@ -989,10 +989,10 @@
   </div>
   <figcaption class="figure-caption text-center">Q-Former 交叉注意力聚合网络架构</figcaption></figure>
 </p>
-<p>声纹支路与视觉支路并行工作：系统采用 WeSpeaker 预训练 ECAPA-TDNN 模型提取 256 维声纹嵌入，与注册模板计算余弦相似度输出声纹匹配分数；第三条通道——跨模态时序一致性校验——不依赖任何身份模板，而是计算唇部运动强度与音频能量包络的归一化互相关，检测音画之间的毫秒级时延错位。三路分数最终汇入自适应融合模块：系统根据唇部亮度与音频信噪比动态分配视觉与声纹权重（暗光场景声纹主导、嘈杂场景视觉主导），输出最终 Accept/Reject 决策，形成“视觉为主、声纹为辅、交叉验证兜底”的三重防御纵深。</p>
+<p>除身份匹配外，系统还从 PM-VFA 的对齐过程本身提取了一个纯视觉的安全信号——帧级对齐置信度：当用户朗读内容与系统下发的验证码一致时，嘴唇视觉特征与目标视位序列高度契合，帧级分类置信度保持在较高水平；当攻击者提交预先录制的其他语句或拼接片段时，视觉特征与目标视位序列存在语义错配，置信度将显著下降。系统据此设立内容校验阈值，在身份匹配之前首先拦截内容不一致的请求，从内容维度为抗重放攻击增加一道前置防线。融合模块综合唇印身份分数与内容一致性分数，输出最终 Accept/Reject 决策。配合注意力探针挖掘的高敏视位字典与大语言模型动态生成的随机验证码，系统形成“唇印身份匹配 + 内容一致性校验 + 验证码动态拓展”的纯视觉防御纵深：攻击者即便伪造了人脸外观，也难以复现注册用户特有的发音肌肉运动规律；即便截获历史视频，也无法通过内容不一致的校验。</p>
 
 <h2>典型攻击防御</h2>
-<p>系统在 VSA、GRID、CN-CVS 和 TCD-TIMIT 四个数据集上开展评估，覆盖英文与中文两种语言环境，测试了自然人冒充、FaceSwap、SimSwap、Wav2Lip、CosyVoice 语音克隆及拼接重放等多种攻击场景。下图展示了 FaceSwap 与 SimSwap 两种典型换脸攻击的攻击源、攻击目标、全脸伪造结果及唇部局部放大细节。</p>
+<p>系统在 VSA、GRID、CN-CVS 和 TCD-TIMIT 四个数据集上开展评估，覆盖英文与中文两种语言环境，测试了自然人冒充、FaceSwap、SimSwap、Wav2Lip 及拼接重放等多种攻击场景。下图展示了 FaceSwap 与 SimSwap 两种典型换脸攻击的攻击源、攻击目标、全脸伪造结果及唇部局部放大细节。</p>
 <p>
 
 
@@ -1019,36 +1019,18 @@
   </div>
   <figcaption class="figure-caption text-center">换脸攻击示例（上排：伪造结果；下排：目标用户与唇部放大对比）</figcaption></figure>
 </p>
-<p>三重防线互补覆盖：攻击者若仅伪造人脸，声纹特征不匹配将被拦截；若仅克隆声音，唇部微动作与个性化发音习惯不符将被识破；若同时伪造视觉和音频，系统还会检测音画之间的毫秒级时序错位。攻击者需同时突破视觉、声学和时序三重验证方有可能通过认证，攻击成本呈指数级增长。</p>
+<p>双重判据互补覆盖：攻击者若伪造人脸外观，唇部微动作与个性化发音习惯不符将被识破；若截获历史视频进行重放或拼接，朗读内容与当次随机验证码不一致将被内容一致性校验拦截；若尝试遍历验证码库，基于高敏视位字典动态生成的“一次性密码”使预录攻击无从下手。攻击者需同时突破身份匹配与内容校验双重防线方有可能通过认证，攻击成本呈指数级增长。</p>
 
 <h2>实验结果</h2>
-<p>在中文自然语言场景（CN-CVS 数据集）下，完整融合方案在自然人冒充场景取得 HTER 1.58%，语音克隆和混合攻击下也分别达到 1.87% 和 2.60% 的最优值。下图以热力图形式对比了四种模态配置在所测试攻击场景下的 HTER 差异。</p>
+<p>在 VSA 数据集统一验证码场景下，系统视觉分支在自然人冒充场景取得 HTER 1.7%，优于 Lip-print 的 1.9% 与 Siamese 的 2.0%；在 GRID 受控室内环境下自然人 HTER 进一步低至 0.3%。下表汇总了系统视觉分支在四个数据集、多种攻击场景下的认证性能（HTER, %，越低越好）。</p>
 <p>
-
-
-
-
-
-
-
-
-<figure  >
-  <div class="d-flex justify-content-center">
-    <div class="w-100" ><img alt="不同模态配置下的认证性能对比" src="/event/nsfc-lip-auth/fusion-heatmap.png"
-               width="796"
-               height="447"
-               loading="lazy" data-zoomable /></div>
-  </div>
-  <figcaption class="figure-caption text-center">不同模态配置下的认证性能对比（CN-CVS 数据集，HTER %，越低越好）</figcaption></figure>
-</p>
-<p>
-<table class="table table-sm table-bordered" style="max-width:640px; margin:0 auto;">
-<thead><tr><th>模态配置</th><th>自然人</th><th>FaceSwap</th><th>语音克隆</th><th>混合攻击</th></tr></thead>
+<table class="table table-sm table-bordered" style="max-width:720px; margin:0 auto;">
+<thead><tr><th>数据集</th><th>自然人</th><th>FaceSwap</th><th>SimSwap</th><th>Wav2Lip</th><th>拼接重放</th></tr></thead>
 <tbody>
-<tr><td>仅视觉</td><td>5.12</td><td>5.34</td><td>—</td><td>—</td></tr>
-<tr><td>仅声纹</td><td>2.19</td><td>—</td><td>43.78</td><td>—</td></tr>
-<tr><td>视觉+声纹融合</td><td>2.24</td><td>2.56</td><td>2.83</td><td>3.68</td></tr>
-<tr><td><strong>视觉+声纹+时序一致性</strong></td><td><strong>1.58</strong></td><td><strong>1.84</strong></td><td><strong>1.87</strong></td><td><strong>2.60</strong></td></tr>
+<tr><td>VSA</td><td><strong>1.7</strong></td><td>2.4</td><td>1.9</td><td>2.2</td><td>—</td></tr>
+<tr><td>GRID</td><td>0.3</td><td>0.7</td><td>1.2</td><td>5.5</td><td>—</td></tr>
+<tr><td>CN-CVS（中文自然场景）</td><td>5.12</td><td>5.34</td><td>5.56</td><td>4.87</td><td>—</td></tr>
+<tr><td>TCD-TIMIT（未见视位组合）</td><td><strong>0.6</strong></td><td>—</td><td>—</td><td>—</td><td><strong>0.8</strong></td></tr>
 </tbody>
 </table>
 </p>
@@ -1070,7 +1052,6 @@
   </div>
   <figcaption class="figure-caption text-center">各方法在五类典型视觉攻击场景下的防御能力雷达图</figcaption></figure>
 </p>
-<p>纯声纹在语音克隆攻击下 HTER 高达 43.78%，几乎失效；纯视觉对语音克隆无防御能力。视觉+声纹双模态融合后，面对 FaceSwap 攻击的 HTER 降至 2.56%，大幅弥补了单模态的致命缺陷；进一步加入时序一致性分数后，自然人 HTER 继续降至 1.58%。时序一致性分数单独对 Wav2Lip 类攻击的检测率达到 80.7%（实测伪造视频平均音画偏移 72.3ms，远超 40ms 生理容差），使 Wav2Lip 攻击下的 HTER 从 2.13% 降至 1.16%。此外，场景自适应加权使系统在暗光（亮度&lt;50）与嘈杂（SNR≈10dB）环境下相比固定权重分别获得 33.7% 与 41.8% 的性能增益。</p>
 <p>
 
 
@@ -1111,8 +1092,8 @@
 <p>在 TCD-TIMIT 数据集的未见视位组合测试中，本作品取得自然人 HTER 0.6%、拼接重放 HTER 0.8%、综合攻击 HTER 1.4% 的最优性能，直接验证了“一次注册、无限验证”的可行性——用户注册后无需补充任何新样本或重新训练模型，系统即可无限生成全新的随机验证码并保持认证精度不衰减。</p>
 
 <h2>系统演示</h2>
-<p>注册阶段：用户初次使用时面对摄像头朗读 3–5 句系统预设验证码，系统在后台自动完成 MD-Encoder 特征提取、PM-VFA 视位分割、ID-Encoder 身份凭证生成与注意力探针字典挖掘，仅存储轻量化的 VIP Token、声纹嵌入向量和高敏视位字典（总存储开销不足 10 KB）。</p>
-<p>验证阶段：系统每次下发一条包含用户高敏视位组合的随机挑战语（一次性验证码），用户朗读后，视觉、声纹与时序一致性三路判据并行运算并输出认证决策。下方演示组件仅包含验证环节——您可以选择预设的样本视频进行验证，也可以自行上传视频文件。</p>
+<p>注册阶段：用户初次使用时面对摄像头朗读 3–5 句系统预设验证码，系统在后台自动完成 MD-Encoder 特征提取、PM-VFA 视位分割、ID-Encoder 身份凭证生成与注意力探针字典挖掘，仅存储轻量化的 VIP Token 与高敏视位字典（总存储开销不足 10 KB）。</p>
+<p>验证阶段：系统每次下发一条包含用户高敏视位组合的随机挑战语（一次性验证码），用户朗读后，唇印身份匹配与内容一致性校验并行运算并输出认证决策。下方演示组件仅包含验证环节——您可以选择预设的样本视频进行验证，也可以自行上传视频文件。</p>
 
 <style>
 #vl-demo{max-width:760px;margin:1.5rem auto;border:1px solid #e3e6eb;border-radius:12px;overflow:hidden;font-size:.95rem;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.05)}
@@ -1162,7 +1143,7 @@
 </style>
 <div id="vl-demo">
   <div class="vl-head">
-    <b>Vox&amp;Lip · 在线验证演示</b>
+    <b>动态唇印 · 在线验证演示</b>
     <span>仅验证环节 · 纯前端模拟</span>
   </div>
   <div class="vl-body">
@@ -1194,54 +1175,51 @@
 
   /* 预设验证样本。视频文件请放入 event/nsfc-lip-auth/demo/ 目录，
      file 字段与文件名一致；文件不存在时卡片自动显示"待补充"占位。 */
+  /* 注册用户本人样本朗读的挑战语（选择该样本时挑战语固定为此句） */
+  var FIXED_CHALLENGE = "屋檐雨滴穿成珠线轻轻落向小花盆里";
+
   var VIDEOS = [
     {
       file: "demo-user.mp4",
       name: "注册用户本人",
       desc: "真实样本 · 朗读挑战语",
       pass: true,
-      scores: { v: 0.9721, a: 0.9413, f: 0.9634 },
+      scores: { v: 0.9721, c: 0.9658, f: 0.9687 },
       seg: [0.97, 0.99, 0.95, 0.98, 0.94],
-      reason: "三重验证全部通过：动态唇印与注册模板高度吻合，声纹匹配，音画时序同步（时延 &lt; 40ms）。"
+      viseme: [{ p: "/w/–/u/", w: 0.97 }, { p: "/q/–/ing/", w: 0.96 }, { p: "/d/–/i/", w: 0.95 }, { p: "/p/–/en/", w: 0.94 }, { p: "/zh/–/u/", w: 0.93 }, { p: "/ch/–/uan/", w: 0.91 }],
+      reason: "动态唇印与注册模板高度吻合（相似度 0.9721），朗读内容与验证码视位序列完全一致，融合判定 0.9687 显著高于阈值 0.5315。"
     },
     {
       file: "impersonator.mp4",
       name: "未注册用户冒充",
       desc: "自然人冒充 · 朗读同一挑战语",
       pass: false,
-      scores: { v: 0.2317, a: 0.3185, f: 0.2762 },
+      scores: { v: 0.2317, c: 0.8624, f: 0.3489 },
       seg: [0.21, 0.28, 0.19, 0.32, 0.24],
-      tags: ["唇印不匹配", "声纹不匹配"],
-      reason: "唇印分支未通过：动态唇印与注册模板不匹配；声纹分支未通过：声纹相似度 0.3185 低于阈值 0.4649。"
+      viseme: [{ p: "/ch/–/uan/", w: 0.26 }, { p: "/zh/–/u/", w: 0.23 }, { p: "/q/–/ing/", w: 0.21 }, { p: "/d/–/i/", w: 0.19 }, { p: "/p/–/en/", w: 0.17 }],
+      tags: ["唇印不匹配"],
+      reason: "唇印分支未通过：动态唇印与注册模板不匹配（相似度 0.2317 低于阈值 0.6000）；朗读内容与验证码一致，内容一致性校验通过——系统判定为他人冒充。"
     },
     {
       file: "faceswap-fake.mp4",
       name: "FaceSwap 换脸伪造",
       desc: "DeepFake 人脸替换攻击",
       pass: false,
-      scores: { v: 0.2512, a: 0.3124, f: 0.2840 },
+      scores: { v: 0.2512, c: 0.3148, f: 0.2760 },
       seg: [0.24, 0.31, 0.22, 0.27, 0.23],
-      tags: ["唇印不匹配", "声纹不匹配"],
-      reason: "唇印分支未通过：唇部动态与注册用户动态唇印不符，检测到换脸伪造特征；声纹分支未通过：声纹相似度低于阈值。"
-    },
-    {
-      file: "wav2lip-fake.mp4",
-      name: "Wav2Lip 唇同步伪造",
-      desc: "唇同步生成攻击",
-      pass: false,
-      scores: { v: 0.5487, a: 0.9322, f: 0.4380 },
-      seg: [0.61, 0.55, 0.48, 0.58, 0.52],
-      tags: ["时序异常", "唇印分数偏低"],
-      reason: "时序一致性校验未通过：检测到音画时序错位（估计时延 72ms，超出 40ms 生理容差）；融合分数 0.4380 低于阈值 0.5315。"
+      viseme: [{ p: "/l/–/uo/", w: 0.22 }, { p: "/x/–/ian/", w: 0.18 }, { p: "/ch/–/uan/", w: 0.15 }, { p: "/p/–/en/", w: 0.14 }],
+      tags: ["唇印不匹配", "内容不一致"],
+      reason: "唇印分支未通过：唇部动态与注册用户动态唇印不符，检测到换脸伪造特征；内容一致性校验未通过：朗读内容与验证码视位序列不一致。"
     }
   ];
 
   /* 上传样本（文件名不等于 CORRECT_FILE 时）的模拟判定 */
   var UPLOAD_REJECT = {
-    scores: { v: 0.2046, a: 0.3517, f: 0.2489 },
+    scores: { v: 0.2046, c: 0.2813, f: 0.2401 },
     seg: [0.19, 0.24, 0.17, 0.29, 0.22],
-    tags: ["唇印不匹配", "声纹不匹配"],
-    reason: "上传样本未通过验证：动态唇印与注册模板不匹配，声纹相似度低于阈值 0.4649。"
+    viseme: [{ p: "/d/–/i/", w: 0.20 }, { p: "/q/–/ing/", w: 0.18 }, { p: "/w/–/u/", w: 0.16 }, { p: "/ch/–/uan/", w: 0.13 }],
+    tags: ["唇印不匹配", "内容不一致"],
+    reason: "上传样本未通过验证：动态唇印与注册模板不匹配（相似度 0.2046 低于阈值 0.6000），朗读内容与验证码视位序列不一致。"
   };
 
   /* 随机挑战语库（取自系统验证码动态生成引擎语料） */
@@ -1252,8 +1230,8 @@
     "傍晚微风送来花香", "院里桂花飘满小径", "清晨小雨打湿石阶"
   ];
 
-  var THRESHOLDS = { v: 0.6000, a: 0.4649, f: 0.5315 };
-  var PIPELINE = ["嘴唇区域提取（Dlib 68 关键点）", "MD-Encoder 多层动态增强编码", "PM-VFA 视位级强制对齐", "Q-Former 身份聚合（VIP Token）", "WeSpeaker 声纹匹配", "跨模态时序一致性校验"];
+  var THRESHOLDS = { v: 0.6000, c: 0.6500, f: 0.5315 };
+  var PIPELINE = ["嘴唇区域提取（Dlib 68 关键点）", "MD-Encoder 多层动态增强编码", "PM-VFA 视位级强制对齐", "内容一致性校验（帧级视位置信度）", "Q-Former 身份聚合（VIP Token）", "融合判定"];
 
   /* ==================== 逻辑区 ==================== */
 
@@ -1290,6 +1268,7 @@
       document.querySelectorAll("#vl-demo .vl-sample").forEach(function (c) { c.classList.remove("vl-selected"); });
       card.classList.add("vl-selected");
       selected = { type: "preset", data: v };
+      if (v.pass) { challengeEl.textContent = FIXED_CHALLENGE; } else { setChallenge(); }
       fileNameEl.textContent = "";
       fileInput.value = "";
       runBtn.disabled = false;
@@ -1305,10 +1284,11 @@
     selected = {
       type: "upload",
       data: isCorrect
-        ? { name: "上传样本（" + f.name + "）", pass: true, scores: VIDEOS[0].scores, seg: VIDEOS[0].seg, reason: "三重验证全部通过：动态唇印与注册模板高度吻合，声纹匹配，音画时序同步（时延 &lt; 40ms）。", tags: [] }
-        : { name: "上传样本（" + f.name + "）", pass: false, scores: UPLOAD_REJECT.scores, seg: UPLOAD_REJECT.seg, reason: UPLOAD_REJECT.reason, tags: UPLOAD_REJECT.tags }
+        ? { name: "上传样本（" + f.name + "）", pass: true, scores: VIDEOS[0].scores, seg: VIDEOS[0].seg, viseme: VIDEOS[0].viseme, reason: VIDEOS[0].reason, tags: [] }
+        : { name: "上传样本（" + f.name + "）", pass: false, scores: UPLOAD_REJECT.scores, seg: UPLOAD_REJECT.seg, viseme: UPLOAD_REJECT.viseme, reason: UPLOAD_REJECT.reason, tags: UPLOAD_REJECT.tags }
     };
     fileNameEl.textContent = "已选择：" + f.name;
+    if (isCorrect) { challengeEl.textContent = FIXED_CHALLENGE; } else { setChallenge(); }
     runBtn.disabled = false;
   });
 
@@ -1343,14 +1323,18 @@
       return '<span class="vl-tag" style="background:#e8f5e9;color:#2e7d32;border-color:#a5d6a7">片段' + (i + 1) + ' ' + sc.toFixed(2) + '</span>';
     }).join("");
     var tagsHtml = (data.tags || []).map(function (t) { return '<span class="vl-tag">' + t + '</span>'; }).join("");
+    var visemeHtml = (data.viseme || []).map(function (vp) {
+      return '<span class="vl-tag" style="' + (pass ? "background:#e8f5e9;color:#2e7d32;border-color:#a5d6a7" : "background:#ffebee;color:#c62828;border-color:#ef9a9a") + '">' + vp.p + ' ' + vp.w.toFixed(2) + '</span>';
+    }).join("");
     resultEl.innerHTML =
       '<div class="vl-verdict ' + (pass ? 'vl-accept' : 'vl-reject') + '">' + (pass ? '✓ 认证通过' : '✗ 认证拒绝') + '</div>' +
       '<div class="vl-result-body">' +
       barHtml("v", "唇印分支", s.v) +
-      barHtml("a", "声纹分支", s.a) +
+      barHtml("c", "内容一致性校验", s.c) +
       barHtml("f", "融合判定", s.f) +
       '<div class="vl-reason"><b>判定说明：</b>' + data.reason + '</div>' +
       '<div class="vl-tags"><b style="font-size:.86rem;color:#37474f">唇动片段分数：</b>' + segHtml + '</div>' +
+      (visemeHtml ? '<div class="vl-tags"><b style="font-size:.86rem;color:#37474f">' + (pass ? '视位对命中（高敏视位字典）：' : '视位对不符：') + '</b>' + visemeHtml + '</div>' : "") +
       (tagsHtml ? '<div class="vl-tags">' + tagsHtml + '</div>' : "") +
       '</div>';
     resultEl.style.display = "block";
