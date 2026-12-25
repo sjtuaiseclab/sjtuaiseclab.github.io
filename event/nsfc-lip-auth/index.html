@@ -1,0 +1,1884 @@
+<!DOCTYPE html>
+<!-- This site was created with Hugo Blox. https://hugoblox.com -->
+<!-- Last Published: 2026年5月13日 --><html lang="zh" >
+
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  
+  
+  
+    <meta name="generator" content="Hugo Blox Builder 5.9.7" />
+  
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+  
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  
+
+  
+  
+  
+    
+      
+      <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono&family=Roboto:wght@400;700&display=swap">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono&family=Roboto:wght@400;700&display=swap" media="print" onload="this.media='all'">
+    
+  
+
+  
+  
+
+  
+  
+    
+    <script src="/js/mathjax-config.js"></script>
+  
+
+  
+
+  <link rel="stylesheet" href="/css/vendor-bundle.min.26c458e6907dc03073573976b7f4044e.css" media="print" onload="this.media='all'">
+
+  
+  
+  
+    
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.4/css/academicons.min.css" integrity="sha512-IW0nhlW5MgNydsXJO40En2EoCkTTjZhI3yuODrZIc8cQ4h1XcF53PsqDHa09NqnkXuIe0Oiyyj171BqZFwISBw==" crossorigin="anonymous" media="print" onload="this.media='all'">
+    
+
+    
+    
+    
+    
+      
+      
+    
+    
+    
+
+    
+    
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.7.1/dist/leaflet.min.css" integrity="" crossorigin="anonymous" media="print" onload="this.media='all'">
+    
+
+    
+
+    
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" integrity="" crossorigin="anonymous" async></script>
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+  
+
+  
+  
+  
+  
+  
+  
+  <link rel="stylesheet" href="/css/wowchemy.1a66d4b4ca3387b714dea76767a092ea.css" />
+
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+    
+    
+    <link rel="stylesheet" href="/css/libs/chroma/github-light.min.css" title="hl-light" media="print" onload="this.media='all'" >
+    <link rel="stylesheet" href="/css/libs/chroma/dracula.min.css" title="hl-dark" media="print" onload="this.media='all'" disabled>
+  
+
+  
+  
+
+
+
+
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HXRW5LR0WH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+
+  function gtag() {
+      dataLayer.push(arguments);
+  }
+
+  function trackOutboundLink(url, target) {
+    gtag('event', 'click', {
+         'event_category': 'outbound',
+         'event_label': url,
+         'transport_type': 'beacon',
+         'event_callback': function () {
+           if (target !== '_blank') {
+             document.location = url;
+           }
+         }
+    });
+    console.debug("Outbound link clicked: " + url);
+  }
+
+  function onClickCallback(event) {
+    if ((event.target.tagName !== 'A') || (event.target.host === window.location.host)) {
+      return;
+    }
+    trackOutboundLink(event.target, event.target.getAttribute('target'));  
+  }
+
+  gtag('js', new Date());
+  gtag('config', 'G-HXRW5LR0WH', {});
+  gtag('set', {'cookie_flags': 'SameSite=None;Secure'});
+
+  
+  document.addEventListener('click', onClickCallback, false);
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+<meta name="description" content="025年9月10日下午，由中国图象图形学学会、蚂蚁集团、云安全联盟CSA大中华区联合主办的2025全球AI攻防挑战赛在上海 Inclusion·外滩大会上圆满收官并举行颁奖典礼。上海交通大学人工智能安全实验室组建的SJTU-AISL团队（成员：武飞、牛子健、丁光豪、康耀宇、刘灿、王桢锐）凭借创新性的技术方案与扎实的实战能力，荣获图像生成赛道与视频生成赛道两项“最佳方案奖”。" />
+
+
+
+<link rel="alternate" hreflang="zh" href="https://sjtuaiseclab.github.io/event/nsfc-lip-auth/" />
+<link rel="canonical" href="https://sjtuaiseclab.github.io/event/nsfc-lip-auth/" />
+
+
+
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+
+
+<link rel="icon" type="image/png" href="/media/icon_hu_70af00b30ae08b44.png" />
+<link rel="apple-touch-icon" type="image/png" href="/media/icon_hu_6458f432f75e2250.png" />
+
+<meta name="theme-color" content="#1565c0" />
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://sjtuaiseclab.github.io/event/nsfc-lip-auth/featured.jpg" />
+
+
+
+  
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="人工智能安全实验室·上海交通大学" />
+<meta property="og:url" content="https://sjtuaiseclab.github.io/event/nsfc-lip-auth/" />
+<meta property="og:title" content="国家自然科学基金面上项目：抵御深度伪造攻击的唇语特征活体检测与身份认证技术研究 | 人工智能安全实验室·上海交通大学" />
+<meta property="og:description" content="上海交通大学人工智能安全实验室承担的国家自然科学基金面上项目，提出基于视位级动态唇印的音视频双因子身份认证系统 Vox&Lip，有效抵御换脸、语音克隆与拼接重放攻击，自然人认证 HTER 低至 1.58%。" /><meta property="og:image" content="https://sjtuaiseclab.github.io/event/nsfc-lip-auth/architecture.png" /><meta property="og:locale" content="zh" />
+
+  
+    <meta
+      property="article:published_time"
+      content="2025-09-10T00:00:00&#43;00:00"
+    />
+  
+  
+    <meta property="article:modified_time" content="2025-09-10T00:00:00&#43;00:00">
+  
+
+
+
+
+
+
+
+  
+    
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://sjtuaiseclab.github.io/event/nsfc-lip-auth/"
+  },
+  "name": "国家自然科学基金面上项目：抵御深度伪造攻击的唇语特征活体检测与身份认证技术研究",
+
+
+  "image": [
+    "https://sjtuaiseclab.github.io/event/nsfc-lip-auth/architecture.png"
+  ],
+
+  "startDate": "2026-12-25T00:00:00Z",
+
+
+  "performer": {
+    "@type": "Person",
+    "name": "王士林"
+  },
+
+  "description": "上海交通大学人工智能安全实验室承担的国家自然科学基金面上项目，提出基于视位级动态唇印的音视频双因子身份认证系统 Vox&Lip，有效抵御换脸、语音克隆与拼接重放攻击，自然人认证 HTER 低至 1.58%。"
+}
+</script>
+
+  
+
+
+
+
+  
+  
+  
+
+  
+  
+
+  
+
+
+  
+  <title>国家自然科学基金面上项目：抵御深度伪造攻击的唇语特征活体检测与身份认证技术研究 | 人工智能安全实验室·上海交通大学</title>
+
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+</head>
+
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper   " data-wc-page-id="0c79f5cd6bc64c0c6f95e52252b90011" >
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <script src="/js/wowchemy-init.min.9e4214442a7711d35691acd58f6f6361.js"></script>
+
+  
+
+
+<aside class="search-modal" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>搜索</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="搜索..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
+        aria-label="搜索...">
+        
+      </div>
+
+      
+      
+
+      
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+
+  <div class="page-header header--fixed">
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+    <div class="container-xl">
+
+      
+      <div class="d-none d-lg-inline-flex">
+        <a class="navbar-brand" href="/">人工智能安全实验室·上海交通大学</a>
+      </div>
+      
+
+      
+      <button type="button" class="navbar-toggler" data-toggle="collapse"
+              data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="切换导航">
+      <span><i class="fas fa-bars"></i></span>
+      </button>
+      
+
+      
+      <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+        <a class="navbar-brand" href="/">人工智能安全实验室·上海交通大学</a>
+      </div>
+      
+
+      
+      
+      <div class="navbar-collapse main-menu-item collapse justify-content-end" id="navbar-content">
+
+        
+        <ul class="navbar-nav d-md-inline-flex">
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/student"><span>在读研究生</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/event"><span>近期事件</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/publication"><span>科研成果</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/contact"><span>联系我们</span></a>
+          </li>
+
+          
+          
+
+        
+
+          
+        </ul>
+      </div>
+
+      <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+
+        
+        
+
+        
+        
+        
+        <li class="nav-item">
+          <a class="nav-link js-search" href="#" aria-label="搜索"><i class="fas fa-search" aria-hidden="true"></i></a>
+        </li>
+        
+
+        
+        
+        
+        <li class="nav-item dropdown theme-dropdown">
+          <a href="#" class="nav-link" data-toggle="dropdown" aria-haspopup="true" aria-label="Display preferences">
+            <i class="fas fa-moon" aria-hidden="true"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="#" class="dropdown-item js-set-theme-light">
+              <span>浅色</span>
+            </a>
+            <a href="#" class="dropdown-item js-set-theme-dark">
+              <span>深色</span>
+            </a>
+            <a href="#" class="dropdown-item js-set-theme-auto">
+              <span>自动</span>
+            </a>
+          </div>
+        </li>
+        
+
+        
+        
+
+      </ul>
+
+    </div>
+  </nav>
+</header>
+
+
+  </div>
+
+  <div class="page-body">
+    
+    
+    
+
+    <div class="pub">
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+<div class="article-container pt-3">
+  <h1>国家自然科学基金面上项目：抵御深度伪造攻击的唇语特征活体检测与身份认证技术研究</h1>
+
+
+
+
+
+
+
+<div class="article-metadata">
+
+
+
+
+
+  <div>
+
+
+  <span >
+      <a href="/author/%E7%8E%8B%E5%A3%AB%E6%9E%97/">王士林</a></span>
+  </div>
+
+
+  <span>
+    12月 25, 2026
+  </span>
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+<div class="article-header article-container featured-image-wrapper mt-4 mb-4" style="max-width: 900px; max-height: 560px;">
+  <div style="position: relative">
+    <img src="/event/nsfc-lip-auth/architecture.png" width="1200" height="674" alt="Vox&Lip 系统整体架构" class="featured-image">
+    <span class="article-header-caption">Vox&amp;Lip 音视频双因子身份认证系统整体架构</span>
+  </div>
+</div>
+
+
+
+  <div class="article-container">
+
+
+      <br>
+
+
+    <div class="row">
+      <div class="col-md-1"></div>
+      <div class="col-md-10">
+        <div class="row">
+          <div class="col-12 col-md-3 pub-row-heading">项目名称</div>
+          <div class="col-12 col-md-9">
+            抵御深度伪造攻击的唇语特征活体检测与身份认证技术研究
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-12 col-md-3 pub-row-heading">资助类别</div>
+          <div class="col-12 col-md-9">
+            国家自然科学基金 面上项目（申请代码 F0116）
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-12 col-md-3 pub-row-heading">负责人</div>
+          <div class="col-12 col-md-9">
+            <a href="/author/%E7%8E%8B%E5%A3%AB%E6%9E%97/">王士林</a>（教授）
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-12 col-md-3 pub-row-heading">依托单位</div>
+          <div class="col-12 col-md-9">
+            上海交通大学
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-12 col-md-3 pub-row-heading">研究期限</div>
+          <div class="col-12 col-md-9">
+            2023年1月 — 2026年12月
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-12 col-md-3 pub-row-heading">直接费用</div>
+          <div class="col-12 col-md-9">
+            60.8万元
+          </div>
+        </div>
+      </div>
+      <div class="col-md-1"></div>
+    </div>
+    <div class="d-md-none space-below"></div>
+
+
+
+
+
+    <div class="space-below"></div>
+
+    <div class="article-style">
+      <h2>项目背景</h2>
+<p>随着生成式人工智能技术的迅猛发展，深度伪造工具使得人脸替换和唇同步伪造的门槛大幅降低，传统基于静态人脸特征的认证系统面临前所未有的安全威胁。2025年，央视报道了一起典型的AI换脸盗刷案件——攻击者利用受害者在社交平台公开的照片和视频生成动态人脸，通过注入攻击绕过某银行App的人脸识别认证系统，在受害人毫不知情的情况下完成大额转账。传统基于静态人脸或声纹的单模态生物特征认证，在深度伪造攻击面前已愈发脆弱。</p>
+<p>
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="央视报道的AI换脸盗刷案件" src="/event/nsfc-lip-auth/news.png"
+               width="1200"
+               height="640"
+               loading="lazy" data-zoomable /></div>
+  </div>
+  <figcaption class="figure-caption text-center">央视报道的AI换脸盗刷案件</figcaption></figure>
+</p>
+<p>具体而言，现有身份认证体系面临三重困境：其一，以生成对抗网络和扩散模型为代表的 DeepFake 技术彻底拉低了多媒体伪造的门槛，嘴唇同步类伪造视频能够完美保留目标人物的面部特征，并可根据任意输入音频生成高度逼真且音画严格对齐的讲话视频；其二，动态交互验证所依赖的验证码库规模极为有限，低随机熵使验证码空间高度可预测，攻击者仅凭预先录制或截获的少量用户视频，即可对合法片段进行拼接重放；其三，单因子认证在复杂环境下性能脆弱——纯音频认证在嘈杂场景中信噪比骤降，纯视觉认证则对暗光、逆光、遮挡等条件高度敏感，且单一模态意味着系统存在明确的单点破绽。</p>
+<p>针对上述问题，本项目通过引入描述用户嘴唇区域及其运动规律的唇语特征，刻画自然人后天形成的讲话风格和习惯，进而同时完成活体检测和身份认证任务，提高认证系统的安全性。项目主要研究工作包含三个方面：（1）自然场景下准确、鲁棒的唇部图像分割技术；（2）语义/身份相关的唇语特征分析与解耦技术；（3）抵御深度伪造攻击、基于唇语特征的活体检测与身份认证技术。</p>
+
+<h2>Vox&amp;Lip 系统设计</h2>
+<p>基于本项目的研究积累，实验室团队构建了「Vox&amp;Lip：验证码可拓展的音视频双因子身份认证系统」，获第十九届全国大学生信息安全竞赛（作品赛）暨第三届“长城杯”网数智安全大赛（作品赛）自由赛道奖项。系统借鉴将视位（Viseme）——音素在视觉层面的对应概念——作为说话人认证基本分析单元的思路，把嘴唇运动图像序列切分为带有语义标签的双视位片段（动态唇印），从而捕捉个体在特定发音过渡上的独特唇部运动习惯。整体设计遵循“一次注册、持续可用”的核心理念：用户初次使用时仅需录制少量验证码视频完成身份模板注册，此后系统可在不要求补充录制、不重新训练模型的前提下，持续动态生成全新的验证码，每一次认证均构成一组不可预测的“一次性密码”。</p>
+<p>
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="视觉分支整体流程" src="/event/nsfc-lip-auth/visual-pipeline.png"
+               width="1200"
+               height="674"
+               loading="lazy" data-zoomable /></div>
+  </div>
+  <figcaption class="figure-caption text-center">视觉分支整体流程</figcaption></figure>
+</p>
+<p>注册阶段负责将用户的全部身份判别信息浓缩为一份轻量化的数字凭证，输出仅包含三部分：VIP Token（固定维度身份向量）、声纹嵌入向量（256维）与高敏视位字典，总存储开销不足 10 KB。验证阶段则是系统与潜在攻击者对抗的核心环节：系统从用户的高敏视位字典中随机选取若干双视位组合，结合大语言模型实时生成包含这些唇印的自然语言语句作为随机验证码；用户朗读后，视觉、声纹与时序一致性三路判据并行运算，最终经自适应融合输出认证决策。</p>
+<p>在视觉支路，系统利用 Dlib 面部关键点检测从全脸图像中精确裁剪出唇部区域（112×112 像素），随后由多层动态增强编码器（MD-Encoder）通过步长 1/2/4 帧的三层级帧间差分策略提取唇部动态特征，覆盖从瞬时爆破音到慢速下颌运动的完整动态特征层次；视觉强制对齐器（PM-VFA）借助多任务学习（帧级视位分类、边界判定与静音感知文本预测三项子任务联合优化），在音频质量高时借助音视频联合对齐、音频不佳时仅依靠视觉独立分割，实现视频帧与视位标签的高精度时序对齐。</p>
+<p>
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="视位示例以及对应的音位" src="/event/nsfc-lip-auth/viseme.png"
+               width="1164"
+               height="435"
+               loading="lazy" data-zoomable /></div>
+  </div>
+  <figcaption class="figure-caption text-center">视位示例：发音 /f/ 与 /v/ 时嘴型几乎完全一致，被归类为同一视位</figcaption></figure>
+</p>
+<p>
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="动态唇印示例" src="/event/nsfc-lip-auth/drawing.png"
+               width="1200"
+               height="674"
+               loading="lazy" data-zoomable /></div>
+  </div>
+  <figcaption class="figure-caption text-center">动态唇印示例：连续两个视位构成的发音过渡片段</figcaption></figure>
+</p>
+<p>
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="基于多任务学习的高精度视觉强制对齐模型结构" src="/event/nsfc-lip-auth/vfa_model.png"
+               width="1026"
+               height="831"
+               loading="lazy" data-zoomable /></div>
+  </div>
+  <figcaption class="figure-caption text-center">PM-VFA：基于多任务学习的高精度视觉强制对齐模型</figcaption></figure>
+</p>
+<p>在核心认证阶段，系统引入 Q-Former 交叉注意力网络，以用户注册阶段提炼的专属身份凭证（VIP Token）为查询向量，对视位片段执行实例级自适应动态软加权聚合，替代传统 PLDA 的固定投影方案——与用户个性化发音习惯高度吻合的片段自动升权，受噪声干扰的片段自动降权。同时，离线“注意力探针”通过分析 Q-Former 的注意力权重分布，自动挖掘用户专属的高敏视位字典，结合大语言模型实现验证码的持续动态拓展，从架构层面瓦解重放攻击与验证码遍历攻击。</p>
+<p>
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="Q-Former网络架构" src="/event/nsfc-lip-auth/qformer.png"
+               width="1200"
+               height="247"
+               loading="lazy" data-zoomable /></div>
+  </div>
+  <figcaption class="figure-caption text-center">Q-Former 交叉注意力聚合网络架构</figcaption></figure>
+</p>
+<p>声纹支路与视觉支路并行工作：系统采用 WeSpeaker 预训练 ECAPA-TDNN 模型提取 256 维声纹嵌入，与注册模板计算余弦相似度输出声纹匹配分数；第三条通道——跨模态时序一致性校验——不依赖任何身份模板，而是计算唇部运动强度与音频能量包络的归一化互相关，检测音画之间的毫秒级时延错位。三路分数最终汇入自适应融合模块：系统根据唇部亮度与音频信噪比动态分配视觉与声纹权重（暗光场景声纹主导、嘈杂场景视觉主导），输出最终 Accept/Reject 决策，形成“视觉为主、声纹为辅、交叉验证兜底”的三重防御纵深。</p>
+
+<h2>典型攻击防御</h2>
+<p>系统在 VSA、GRID、CN-CVS 和 TCD-TIMIT 四个数据集上开展评估，覆盖英文与中文两种语言环境，测试了自然人冒充、FaceSwap、SimSwap、Wav2Lip、CosyVoice 语音克隆及拼接重放等多种攻击场景。下图展示了 FaceSwap 与 SimSwap 两种典型换脸攻击的攻击源、攻击目标、全脸伪造结果及唇部局部放大细节。</p>
+<p>
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" >
+      <div class="row" style="margin:0;">
+        <div class="col-4 px-1"><img alt="攻击者原脸" src="/event/nsfc-lip-auth/att_source.png" class="w-100" loading="lazy" data-zoomable /><div class="figure-caption text-center mt-1">攻击者原脸</div></div>
+        <div class="col-4 px-1"><img alt="FaceSwap换脸结果" src="/event/nsfc-lip-auth/att_faceswap.png" class="w-100" loading="lazy" data-zoomable /><div class="figure-caption text-center mt-1">FaceSwap 换脸结果</div></div>
+        <div class="col-4 px-1"><img alt="SimSwap换脸结果" src="/event/nsfc-lip-auth/att_simswap.png" class="w-100" loading="lazy" data-zoomable /><div class="figure-caption text-center mt-1">SimSwap 换脸结果</div></div>
+      </div>
+      <div class="row" style="margin:0; margin-top:4px;">
+        <div class="col-4 px-1"><img alt="攻击目标用户" src="/event/nsfc-lip-auth/att_target.png" class="w-100" loading="lazy" data-zoomable /><div class="figure-caption text-center mt-1">攻击目标用户</div></div>
+        <div class="col-4 px-1"><img alt="FaceSwap唇部局部放大" src="/event/nsfc-lip-auth/att_faceswap_lip.png" class="w-100" loading="lazy" data-zoomable /><div class="figure-caption text-center mt-1">FaceSwap 唇部局部放大</div></div>
+        <div class="col-4 px-1"><img alt="SimSwap唇部局部放大" src="/event/nsfc-lip-auth/att_simswap_lip.png" class="w-100" loading="lazy" data-zoomable /><div class="figure-caption text-center mt-1">SimSwap 唇部局部放大</div></div>
+      </div>
+    </div>
+  </div>
+  <figcaption class="figure-caption text-center">换脸攻击示例（上排：伪造结果；下排：目标用户与唇部放大对比）</figcaption></figure>
+</p>
+<p>三重防线互补覆盖：攻击者若仅伪造人脸，声纹特征不匹配将被拦截；若仅克隆声音，唇部微动作与个性化发音习惯不符将被识破；若同时伪造视觉和音频，系统还会检测音画之间的毫秒级时序错位。攻击者需同时突破视觉、声学和时序三重验证方有可能通过认证，攻击成本呈指数级增长。</p>
+
+<h2>实验结果</h2>
+<p>在中文自然语言场景（CN-CVS 数据集）下，完整融合方案在自然人冒充场景取得 HTER 1.58%，语音克隆和混合攻击下也分别达到 1.87% 和 2.60% 的最优值。下图以热力图形式对比了四种模态配置在所测试攻击场景下的 HTER 差异。</p>
+<p>
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="不同模态配置下的认证性能对比" src="/event/nsfc-lip-auth/fusion-heatmap.png"
+               width="796"
+               height="447"
+               loading="lazy" data-zoomable /></div>
+  </div>
+  <figcaption class="figure-caption text-center">不同模态配置下的认证性能对比（CN-CVS 数据集，HTER %，越低越好）</figcaption></figure>
+</p>
+<p>
+<table class="table table-sm table-bordered" style="max-width:640px; margin:0 auto;">
+<thead><tr><th>模态配置</th><th>自然人</th><th>FaceSwap</th><th>语音克隆</th><th>混合攻击</th></tr></thead>
+<tbody>
+<tr><td>仅视觉</td><td>5.12</td><td>5.34</td><td>—</td><td>—</td></tr>
+<tr><td>仅声纹</td><td>2.19</td><td>—</td><td>43.78</td><td>—</td></tr>
+<tr><td>视觉+声纹融合</td><td>2.24</td><td>2.56</td><td>2.83</td><td>3.68</td></tr>
+<tr><td><strong>视觉+声纹+时序一致性</strong></td><td><strong>1.58</strong></td><td><strong>1.84</strong></td><td><strong>1.87</strong></td><td><strong>2.60</strong></td></tr>
+</tbody>
+</table>
+</p>
+<p>
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="防御能力雷达图" src="/event/nsfc-lip-auth/defense-radar.png"
+               width="737"
+               height="624"
+               loading="lazy" data-zoomable /></div>
+  </div>
+  <figcaption class="figure-caption text-center">各方法在五类典型视觉攻击场景下的防御能力雷达图</figcaption></figure>
+</p>
+<p>纯声纹在语音克隆攻击下 HTER 高达 43.78%，几乎失效；纯视觉对语音克隆无防御能力。视觉+声纹双模态融合后，面对 FaceSwap 攻击的 HTER 降至 2.56%，大幅弥补了单模态的致命缺陷；进一步加入时序一致性分数后，自然人 HTER 继续降至 1.58%。时序一致性分数单独对 Wav2Lip 类攻击的检测率达到 80.7%（实测伪造视频平均音画偏移 72.3ms，远超 40ms 生理容差），使 Wav2Lip 攻击下的 HTER 从 2.13% 降至 1.16%。此外，场景自适应加权使系统在暗光（亮度&lt;50）与嘈杂（SNR≈10dB）环境下相比固定权重分别获得 33.7% 与 41.8% 的性能增益。</p>
+<p>
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="消融实验HTER对比汇总" src="/event/nsfc-lip-auth/ablation.png"
+               width="913"
+               height="734"
+               loading="lazy" data-zoomable /></div>
+  </div>
+  <figcaption class="figure-caption text-center">消融实验 HTER 对比汇总（VSA 数据集）</figcaption></figure>
+</p>
+<p>消融实验验证了各组件的独立贡献：MD-Encoder 多层联合（步长 1+2+4）相比单层差分在自然人场景下将 HTER 从 2.8% 降至 1.7%；PM-VFA 视位级分割相比句级全局方案将自然人 HTER 从 15.2% 降至 1.7%；Q-Former 注意力聚合相比 ASP 方案将 DeepFake 平均 HTER 从 3.4% 降至 2.2%。</p>
+<p>
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="高敏视位字典大小对认证性能的影响" src="/event/nsfc-lip-auth/dict-size.png"
+               width="673"
+               height="415"
+               loading="lazy" data-zoomable /></div>
+  </div>
+  <figcaption class="figure-caption text-center">高敏视位字典大小 K 对认证性能的影响（16 类视位，理论组合上限 256）</figcaption></figure>
+</p>
+<p>在 TCD-TIMIT 数据集的未见视位组合测试中，本作品取得自然人 HTER 0.6%、拼接重放 HTER 0.8%、综合攻击 HTER 1.4% 的最优性能，直接验证了“一次注册、无限验证”的可行性——用户注册后无需补充任何新样本或重新训练模型，系统即可无限生成全新的随机验证码并保持认证精度不衰减。</p>
+
+<h2>系统演示</h2>
+<p>注册阶段：用户初次使用时面对摄像头朗读 3–5 句系统预设验证码，系统在后台自动完成 MD-Encoder 特征提取、PM-VFA 视位分割、ID-Encoder 身份凭证生成与注意力探针字典挖掘，仅存储轻量化的 VIP Token、声纹嵌入向量和高敏视位字典（总存储开销不足 10 KB）。</p>
+<p>验证阶段：系统每次下发一条包含用户高敏视位组合的随机挑战语（一次性验证码），用户朗读后，视觉、声纹与时序一致性三路判据并行运算并输出认证决策。下方演示组件仅包含验证环节——您可以选择预设的样本视频进行验证，也可以自行上传视频文件。</p>
+
+<style>
+#vl-demo{max-width:760px;margin:1.5rem auto;border:1px solid #e3e6eb;border-radius:12px;overflow:hidden;font-size:.95rem;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+#vl-demo .vl-head{background:linear-gradient(90deg,#1565c0,#0d47a1);color:#fff;padding:.9rem 1.2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+#vl-demo .vl-head b{font-size:1.05rem}
+#vl-demo .vl-head span{opacity:.85;font-size:.8rem}
+#vl-demo .vl-body{padding:1.2rem}
+#vl-demo .vl-label{font-weight:600;color:#37474f;margin-bottom:.4rem;font-size:.9rem}
+#vl-demo .vl-challenge{background:#f5f7fa;border:1px dashed #b0bec5;border-radius:10px;padding:1rem;text-align:center;margin-bottom:1.1rem}
+#vl-demo .vl-challenge-text{font-size:1.35rem;font-weight:700;letter-spacing:.12em;color:#0d47a1;margin:.4rem 0}
+#vl-demo .vl-btn{border:1px solid #1565c0;background:#fff;color:#1565c0;border-radius:20px;padding:.25rem 1rem;font-size:.82rem;cursor:pointer}
+#vl-demo .vl-btn:hover{background:#e3f2fd}
+#vl-demo .vl-sample-grid{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1rem}
+#vl-demo .vl-sample{flex:1 1 200px;max-width:260px;border:2px solid #e0e0e0;border-radius:10px;padding:.6rem;cursor:pointer;transition:border-color .15s,box-shadow .15s;background:#fafafa}
+#vl-demo .vl-sample:hover{border-color:#90caf9}
+#vl-demo .vl-sample.vl-selected{border-color:#1565c0;box-shadow:0 0 0 3px rgba(21,101,192,.12);background:#f3f8ff}
+#vl-demo .vl-sample video{width:100%;border-radius:6px;background:#000;display:block}
+#vl-demo .vl-sample-name{font-size:.82rem;font-weight:600;margin-top:.45rem;color:#37474f;text-align:center}
+#vl-demo .vl-sample-desc{font-size:.75rem;color:#78909c;text-align:center;margin-top:.15rem}
+#vl-demo .vl-sample-placeholder{width:100%;aspect-ratio:16/9;border-radius:6px;background:#eceff1;display:flex;align-items:center;justify-content:center;font-size:.78rem;color:#90a4ae;text-align:center;padding:.4rem}
+#vl-demo .vl-upload{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem;margin-bottom:1.1rem;background:#fff8e1;border:1px solid #ffe082;border-radius:10px;padding:.7rem .9rem}
+#vl-demo .vl-upload .vl-label{margin:0}
+#vl-demo .vl-run{display:block;width:100%;background:#1565c0;color:#fff;border:none;border-radius:8px;padding:.75rem;font-size:1rem;font-weight:600;cursor:pointer}
+#vl-demo .vl-run:hover{background:#0d47a1}
+#vl-demo .vl-run:disabled{background:#90a4ae;cursor:not-allowed}
+#vl-demo .vl-progress{margin-top:1rem;background:#f5f7fa;border-radius:10px;padding:.9rem 1.1rem}
+#vl-demo .vl-step{display:flex;align-items:center;gap:.6rem;padding:.28rem 0;font-size:.88rem;color:#90a4ae}
+#vl-demo .vl-step.vl-done{color:#2e7d32}
+#vl-demo .vl-step.vl-active{color:#1565c0;font-weight:600}
+#vl-demo .vl-step .vl-dot{width:18px;height:18px;border-radius:50%;border:2px solid currentColor;display:inline-flex;align-items:center;justify-content:center;font-size:.7rem;flex:none}
+#vl-demo .vl-result{margin-top:1rem;border-radius:10px;border:1px solid #e3e6eb;overflow:hidden}
+#vl-demo .vl-verdict{padding:1rem 1.2rem;font-size:1.15rem;font-weight:700;color:#fff;text-align:center}
+#vl-demo .vl-verdict.vl-accept{background:linear-gradient(90deg,#2e7d32,#1b5e20)}
+#vl-demo .vl-verdict.vl-reject{background:linear-gradient(90deg,#c62828,#8e0000)}
+#vl-demo .vl-result-body{padding:1rem 1.2rem}
+#vl-demo .vl-score{margin-bottom:.85rem}
+#vl-demo .vl-score-k{display:flex;justify-content:space-between;font-size:.86rem;font-weight:600;color:#37474f;margin-bottom:.25rem}
+#vl-demo .vl-score-k .vl-th{color:#90a4ae;font-weight:400}
+#vl-demo .vl-bar{height:10px;background:#eceff1;border-radius:5px;position:relative;overflow:hidden}
+#vl-demo .vl-bar-fill{height:100%;border-radius:5px;background:#43a047}
+#vl-demo .vl-bar-fill.vl-fail{background:#e53935}
+#vl-demo .vl-bar-th{position:absolute;top:-2px;height:14px;width:2px;background:#37474f;opacity:.55}
+#vl-demo .vl-reason{background:#f5f7fa;border-radius:8px;padding:.7rem .9rem;font-size:.86rem;color:#455a64;margin-top:.6rem}
+#vl-demo .vl-tags{margin-top:.6rem}
+#vl-demo .vl-tag{display:inline-block;background:#ffebee;color:#c62828;border:1px solid #ef9a9a;border-radius:12px;font-size:.75rem;padding:.1rem .6rem;margin-right:.35rem}
+#vl-demo .vl-note{margin-top:1rem;font-size:.78rem;color:#90a4ae;text-align:center}
+</style>
+<div id="vl-demo">
+  <div class="vl-head">
+    <b>Vox&amp;Lip · 在线验证演示</b>
+    <span>仅验证环节 · 纯前端模拟</span>
+  </div>
+  <div class="vl-body">
+    <div class="vl-label">当次随机挑战语（一次性验证码）</div>
+    <div class="vl-challenge">
+      <div class="vl-challenge-text" id="vl-challenge">清晨小雨轻敲窗台</div>
+      <button class="vl-btn" id="vl-refresh" type="button">↻ 换一条挑战语</button>
+    </div>
+    <div class="vl-label">选择验证样本</div>
+    <div class="vl-sample-grid" id="vl-sample-grid"></div>
+    <div class="vl-upload">
+      <div class="vl-label">或自行上传视频文件（mp4 / webm）：</div>
+      <input type="file" id="vl-file" accept="video/mp4,video/webm">
+      <span id="vl-file-name" style="font-size:.85rem;color:#6d4c41"></span>
+    </div>
+    <button class="vl-run" id="vl-run" type="button" disabled>开始验证</button>
+    <div class="vl-progress" id="vl-progress" style="display:none"></div>
+    <div class="vl-result" id="vl-result" style="display:none"></div>
+    <div class="vl-note">注：本演示为纯前端模拟，未接入真实模型推理。仅当选择/上传与注册用户一致的视频样本时验证通过，其余样本一律拒绝。</div>
+  </div>
+</div>
+<script>
+(function () {
+  "use strict";
+
+  /* ==================== 配置区（按需修改） ==================== */
+  /* 唯一可通过验证的视频文件名（预设样本与上传样本均按此文件名判定） */
+  var CORRECT_FILE = "demo-user.mp4";
+
+  /* 预设验证样本。视频文件请放入 event/nsfc-lip-auth/demo/ 目录，
+     file 字段与文件名一致；文件不存在时卡片自动显示"待补充"占位。 */
+  var VIDEOS = [
+    {
+      file: "demo-user.mp4",
+      name: "注册用户本人",
+      desc: "真实样本 · 朗读挑战语",
+      pass: true,
+      scores: { v: 0.9721, a: 0.9413, f: 0.9634 },
+      seg: [0.97, 0.99, 0.95, 0.98, 0.94],
+      reason: "三重验证全部通过：动态唇印与注册模板高度吻合，声纹匹配，音画时序同步（时延 &lt; 40ms）。"
+    },
+    {
+      file: "impersonator.mp4",
+      name: "未注册用户冒充",
+      desc: "自然人冒充 · 朗读同一挑战语",
+      pass: false,
+      scores: { v: 0.2317, a: 0.3185, f: 0.2762 },
+      seg: [0.21, 0.28, 0.19, 0.32, 0.24],
+      tags: ["唇印不匹配", "声纹不匹配"],
+      reason: "唇印分支未通过：动态唇印与注册模板不匹配；声纹分支未通过：声纹相似度 0.3185 低于阈值 0.4649。"
+    },
+    {
+      file: "faceswap-fake.mp4",
+      name: "FaceSwap 换脸伪造",
+      desc: "DeepFake 人脸替换攻击",
+      pass: false,
+      scores: { v: 0.2512, a: 0.3124, f: 0.2840 },
+      seg: [0.24, 0.31, 0.22, 0.27, 0.23],
+      tags: ["唇印不匹配", "声纹不匹配"],
+      reason: "唇印分支未通过：唇部动态与注册用户动态唇印不符，检测到换脸伪造特征；声纹分支未通过：声纹相似度低于阈值。"
+    },
+    {
+      file: "wav2lip-fake.mp4",
+      name: "Wav2Lip 唇同步伪造",
+      desc: "唇同步生成攻击",
+      pass: false,
+      scores: { v: 0.5487, a: 0.9322, f: 0.4380 },
+      seg: [0.61, 0.55, 0.48, 0.58, 0.52],
+      tags: ["时序异常", "唇印分数偏低"],
+      reason: "时序一致性校验未通过：检测到音画时序错位（估计时延 72ms，超出 40ms 生理容差）；融合分数 0.4380 低于阈值 0.5315。"
+    }
+  ];
+
+  /* 上传样本（文件名不等于 CORRECT_FILE 时）的模拟判定 */
+  var UPLOAD_REJECT = {
+    scores: { v: 0.2046, a: 0.3517, f: 0.2489 },
+    seg: [0.19, 0.24, 0.17, 0.29, 0.22],
+    tags: ["唇印不匹配", "声纹不匹配"],
+    reason: "上传样本未通过验证：动态唇印与注册模板不匹配，声纹相似度低于阈值 0.4649。"
+  };
+
+  /* 随机挑战语库（取自系统验证码动态生成引擎语料） */
+  var CHALLENGES = [
+    "清晨小雨轻敲窗台", "院里桂花迎来秋意", "傍晚微风拂过柳梢",
+    "窗外云影缓缓移动", "院里桂花悄悄开放", "傍晚微风掠过湖面",
+    "清晨小雨洗亮长街", "窗外云影掠过屋顶", "院里桂花染香衣袖",
+    "傍晚微风送来花香", "院里桂花飘满小径", "清晨小雨打湿石阶"
+  ];
+
+  var THRESHOLDS = { v: 0.6000, a: 0.4649, f: 0.5315 };
+  var PIPELINE = ["嘴唇区域提取（Dlib 68 关键点）", "MD-Encoder 多层动态增强编码", "PM-VFA 视位级强制对齐", "Q-Former 身份聚合（VIP Token）", "WeSpeaker 声纹匹配", "跨模态时序一致性校验"];
+
+  /* ==================== 逻辑区 ==================== */
+
+  var demo = document.getElementById("vl-demo");
+  var grid = document.getElementById("vl-sample-grid");
+  var challengeEl = document.getElementById("vl-challenge");
+  var runBtn = document.getElementById("vl-run");
+  var progressEl = document.getElementById("vl-progress");
+  var resultEl = document.getElementById("vl-result");
+  var fileInput = document.getElementById("vl-file");
+  var fileNameEl = document.getElementById("vl-file-name");
+  var selected = null;   /* {type:'preset'|'upload', data} */
+
+  function randOf(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+
+  function setChallenge() { challengeEl.textContent = randOf(CHALLENGES); }
+  document.getElementById("vl-refresh").addEventListener("click", setChallenge);
+
+  /* 渲染预设样本卡片 */
+  VIDEOS.forEach(function (v) {
+    var card = document.createElement("div");
+    card.className = "vl-sample";
+    card.innerHTML = '<video controls preload="metadata" muted src="demo/' + v.file + '"></video>' +
+      '<div class="vl-sample-name">' + v.name + '</div>' +
+      '<div class="vl-sample-desc">' + v.desc + '</div>';
+    var video = card.querySelector("video");
+    video.addEventListener("error", function () {
+      card.querySelector("video").replaceWith(Object.assign(document.createElement("div"), {
+        className: "vl-sample-placeholder",
+        textContent: "视频待补充：\ndemo/" + v.file
+      }));
+    });
+    card.addEventListener("click", function () {
+      document.querySelectorAll("#vl-demo .vl-sample").forEach(function (c) { c.classList.remove("vl-selected"); });
+      card.classList.add("vl-selected");
+      selected = { type: "preset", data: v };
+      fileNameEl.textContent = "";
+      fileInput.value = "";
+      runBtn.disabled = false;
+    });
+    grid.appendChild(card);
+  });
+
+  fileInput.addEventListener("change", function () {
+    if (!fileInput.files.length) { return; }
+    var f = fileInput.files[0];
+    document.querySelectorAll("#vl-demo .vl-sample").forEach(function (c) { c.classList.remove("vl-selected"); });
+    var isCorrect = f.name === CORRECT_FILE;
+    selected = {
+      type: "upload",
+      data: isCorrect
+        ? { name: "上传样本（" + f.name + "）", pass: true, scores: VIDEOS[0].scores, seg: VIDEOS[0].seg, reason: "三重验证全部通过：动态唇印与注册模板高度吻合，声纹匹配，音画时序同步（时延 &lt; 40ms）。", tags: [] }
+        : { name: "上传样本（" + f.name + "）", pass: false, scores: UPLOAD_REJECT.scores, seg: UPLOAD_REJECT.seg, reason: UPLOAD_REJECT.reason, tags: UPLOAD_REJECT.tags }
+    };
+    fileNameEl.textContent = "已选择：" + f.name;
+    runBtn.disabled = false;
+  });
+
+  function renderProgress() {
+    progressEl.style.display = "block";
+    resultEl.style.display = "none";
+    progressEl.innerHTML = "";
+    PIPELINE.forEach(function (step, i) {
+      var row = document.createElement("div");
+      row.className = "vl-step";
+      row.innerHTML = '<span class="vl-dot"></span><span>' + step + '</span>';
+      progressEl.appendChild(row);
+    });
+    return Array.prototype.slice.call(progressEl.children);
+  }
+
+  function barHtml(key, label, score) {
+    var th = THRESHOLDS[key];
+    var pass = score >= th;
+    var pct = Math.max(4, Math.round(score * 100));
+    var thPct = Math.round(th * 100);
+    return '<div class="vl-score">' +
+      '<div class="vl-score-k"><span>' + key + ' · ' + label + '</span><span class="vl-th">' + score.toFixed(4) + ' / 阈值 ' + th.toFixed(4) + '</span></div>' +
+      '<div class="vl-bar"><div class="vl-bar-fill' + (pass ? '' : ' vl-fail') + '" style="width:' + pct + '%"></div><div class="vl-bar-th" style="left:' + thPct + '%"></div></div>' +
+      '</div>';
+  }
+
+  function renderResult(data) {
+    var s = data.scores;
+    var pass = data.pass;
+    var segHtml = data.seg.map(function (sc, i) {
+      return '<span class="vl-tag" style="background:#e8f5e9;color:#2e7d32;border-color:#a5d6a7">片段' + (i + 1) + ' ' + sc.toFixed(2) + '</span>';
+    }).join("");
+    var tagsHtml = (data.tags || []).map(function (t) { return '<span class="vl-tag">' + t + '</span>'; }).join("");
+    resultEl.innerHTML =
+      '<div class="vl-verdict ' + (pass ? 'vl-accept' : 'vl-reject') + '">' + (pass ? '✓ 认证通过' : '✗ 认证拒绝') + '</div>' +
+      '<div class="vl-result-body">' +
+      barHtml("v", "唇印分支", s.v) +
+      barHtml("a", "声纹分支", s.a) +
+      barHtml("f", "融合判定", s.f) +
+      '<div class="vl-reason"><b>判定说明：</b>' + data.reason + '</div>' +
+      '<div class="vl-tags"><b style="font-size:.86rem;color:#37474f">唇动片段分数：</b>' + segHtml + '</div>' +
+      (tagsHtml ? '<div class="vl-tags">' + tagsHtml + '</div>' : "") +
+      '</div>';
+    resultEl.style.display = "block";
+  }
+
+  runBtn.addEventListener("click", function () {
+    if (!selected) { return; }
+    runBtn.disabled = true;
+    fileInput.disabled = true;
+    var rows = renderProgress();
+    var i = 0;
+    (function tick() {
+      if (i < rows.length) {
+        rows[i].classList.add("vl-active");
+        setTimeout(function () {
+          rows[i].classList.remove("vl-active");
+          rows[i].classList.add("vl-done");
+          rows[i].querySelector(".vl-dot").textContent = "✓";
+          i++;
+          tick();
+        }, 380);
+      } else {
+        setTimeout(function () {
+          progressEl.style.display = "none";
+          renderResult(selected.data);
+          runBtn.disabled = false;
+          fileInput.disabled = false;
+        }, 350);
+      }
+    })();
+  });
+})();
+</script>
+
+    </div>
+
+<div class="share-box">
+  <ul class="share">
+    
+      
+      
+      
+        
+      
+      
+      
+      
+      
+      
+      
+      <li>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsjtuaiseclab.github.io%2Fevent%2Fnsfc-lip-auth%2F&amp;text=%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E9%9D%A2%E4%B8%8A%E9%A1%B9%E7%9B%AE%EF%BC%9A%E6%8A%B5%E5%BE%A1%E6%B7%B1%E5%BA%A6%E4%BC%AA%E9%80%A0%E6%94%BB%E5%87%BB%E7%9A%84%E5%94%87%E8%AF%AD%E7%89%B9%E5%BE%81%E6%B4%BB%E4%BD%93%E6%A3%80%E6%B5%8B%E4%B8%8E%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E6%8A%80%E6%9C%AF%E7%A0%94%E7%A9%B6" target="_blank" rel="noopener" class="share-btn-twitter" aria-label="twitter">
+          <i class="fab fa-twitter"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      
+      
+      
+      
+      <li>
+        <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fsjtuaiseclab.github.io%2Fevent%2Fnsfc-lip-auth%2F&amp;t=%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E9%9D%A2%E4%B8%8A%E9%A1%B9%E7%9B%AE%EF%BC%9A%E6%8A%B5%E5%BE%A1%E6%B7%B1%E5%BA%A6%E4%BC%AA%E9%80%A0%E6%94%BB%E5%87%BB%E7%9A%84%E5%94%87%E8%AF%AD%E7%89%B9%E5%BE%81%E6%B4%BB%E4%BD%93%E6%A3%80%E6%B5%8B%E4%B8%8E%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E6%8A%80%E6%9C%AF%E7%A0%94%E7%A9%B6" target="_blank" rel="noopener" class="share-btn-facebook" aria-label="facebook">
+          <i class="fab fa-facebook"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      
+      
+      
+      
+        
+      
+      <li>
+        <a href="mailto:?subject=%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E9%9D%A2%E4%B8%8A%E9%A1%B9%E7%9B%AE%EF%BC%9A%E6%8A%B5%E5%BE%A1%E6%B7%B1%E5%BA%A6%E4%BC%AA%E9%80%A0%E6%94%BB%E5%87%BB%E7%9A%84%E5%94%87%E8%AF%AD%E7%89%B9%E5%BE%81%E6%B4%BB%E4%BD%93%E6%A3%80%E6%B5%8B%E4%B8%8E%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E6%8A%80%E6%9C%AF%E7%A0%94%E7%A9%B6&amp;body=https%3A%2F%2Fsjtuaiseclab.github.io%2Fevent%2Fnsfc-lip-auth%2F" target="_blank" rel="noopener" class="share-btn-email" aria-label="envelope">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      
+      
+      
+      
+      <li>
+        <a href="https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fsjtuaiseclab.github.io%2Fevent%2Fnsfc-lip-auth%2F&amp;title=%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E9%9D%A2%E4%B8%8A%E9%A1%B9%E7%9B%AE%EF%BC%9A%E6%8A%B5%E5%BE%A1%E6%B7%B1%E5%BA%A6%E4%BC%AA%E9%80%A0%E6%94%BB%E5%87%BB%E7%9A%84%E5%94%87%E8%AF%AD%E7%89%B9%E5%BE%81%E6%B4%BB%E4%BD%93%E6%A3%80%E6%B5%8B%E4%B8%8E%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E6%8A%80%E6%9C%AF%E7%A0%94%E7%A9%B6" target="_blank" rel="noopener" class="share-btn-linkedin" aria-label="linkedin-in">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      
+      
+      
+      
+      <li>
+        <a href="whatsapp://send?text=%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E9%9D%A2%E4%B8%8A%E9%A1%B9%E7%9B%AE%EF%BC%9A%E6%8A%B5%E5%BE%A1%E6%B7%B1%E5%BA%A6%E4%BC%AA%E9%80%A0%E6%94%BB%E5%87%BB%E7%9A%84%E5%94%87%E8%AF%AD%E7%89%B9%E5%BE%81%E6%B4%BB%E4%BD%93%E6%A3%80%E6%B5%8B%E4%B8%8E%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E6%8A%80%E6%9C%AF%E7%A0%94%E7%A9%B6%20https%3A%2F%2Fsjtuaiseclab.github.io%2Fevent%2Fnsfc-lip-auth%2F" target="_blank" rel="noopener" class="share-btn-whatsapp" aria-label="whatsapp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      
+      
+      
+      
+      <li>
+        <a href="https://service.weibo.com/share/share.php?url=https%3A%2F%2Fsjtuaiseclab.github.io%2Fevent%2Fnsfc-lip-auth%2F&amp;title=%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E9%9D%A2%E4%B8%8A%E9%A1%B9%E7%9B%AE%EF%BC%9A%E6%8A%B5%E5%BE%A1%E6%B7%B1%E5%BA%A6%E4%BC%AA%E9%80%A0%E6%94%BB%E5%87%BB%E7%9A%84%E5%94%87%E8%AF%AD%E7%89%B9%E5%BE%81%E6%B4%BB%E4%BD%93%E6%A3%80%E6%B5%8B%E4%B8%8E%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E6%8A%80%E6%9C%AF%E7%A0%94%E7%A9%B6" target="_blank" rel="noopener" class="share-btn-weibo" aria-label="weibo">
+          <i class="fab fa-weibo"></i>
+        </a>
+      </li>
+    
+  </ul>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+    
+
+
+
+  
+  
+  
+  
+  
+  <div class="media author-card content-widget-hr">
+    
+      
+      <a href="/author/%E6%AD%A6%E9%A3%9E/"><img class="avatar mr-3 avatar-circle" src="/author/%E6%AD%A6%E9%A3%9E/avatar_hu_617388077f5da5ad.jpg" alt="武飞"></a>
+    
+
+    <div class="media-body">
+      <h5 class="card-title"><a href="/author/%E6%AD%A6%E9%A3%9E/">武飞</a></h5>
+      <h6 class="card-subtitle">硕士研究生</h6>
+      
+      <ul class="network-icon" aria-hidden="true">
+  
+    
+    
+    
+      
+    
+    
+    
+    
+    
+    <li>
+      <a href="mailto:wu_fei@sjtu.edu.cn" >
+        <i class="fas fa-envelope"></i>
+      </a>
+    </li>
+  
+</ul>
+
+    </div>
+  </div>
+
+
+  
+    
+
+
+
+  
+  
+  
+  
+  
+  <div class="media author-card content-widget-hr">
+    
+      
+      <a href="/author/%E5%BA%B7%E8%80%80%E5%AE%87/"><img class="avatar mr-3 avatar-circle" src="/author/%E5%BA%B7%E8%80%80%E5%AE%87/avatar_hu_b756ba221c483775.jpg" alt="康耀宇"></a>
+    
+
+    <div class="media-body">
+      <h5 class="card-title"><a href="/author/%E5%BA%B7%E8%80%80%E5%AE%87/">康耀宇</a></h5>
+      <h6 class="card-subtitle">硕士研究生</h6>
+      
+      <ul class="network-icon" aria-hidden="true">
+  
+    
+    
+    
+      
+    
+    
+    
+    
+    
+    <li>
+      <a href="mailto:kangyaoyu@sjtu.edu.cn" >
+        <i class="fas fa-envelope"></i>
+      </a>
+    </li>
+  
+</ul>
+
+    </div>
+  </div>
+
+
+  
+    
+
+
+
+  
+  
+  
+  
+  
+  <div class="media author-card content-widget-hr">
+    
+      
+      <a href="/author/%E5%88%98%E7%81%BF/"><img class="avatar mr-3 avatar-circle" src="/author/%E5%88%98%E7%81%BF/avatar_hu_d24e502fe1094be3.jpg" alt="刘灿"></a>
+    
+
+    <div class="media-body">
+      <h5 class="card-title"><a href="/author/%E5%88%98%E7%81%BF/">刘灿</a></h5>
+      <h6 class="card-subtitle">硕士研究生</h6>
+      
+      <ul class="network-icon" aria-hidden="true">
+  
+    
+    
+    
+      
+    
+    
+    
+    
+    
+    <li>
+      <a href="mailto:liucan1013@sjtu.edu.cn" >
+        <i class="fas fa-envelope"></i>
+      </a>
+    </li>
+  
+</ul>
+
+    </div>
+  </div>
+
+
+  
+    
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+</div>
+  </div>
+
+  <div class="page-footer">
+    
+    
+    <div class="container">
+      <footer class="site-footer">
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+  <p class="powered-by">
+    
+    
+    
+      
+      
+      
+      
+      
+      
+      由<a href="https://hugoblox.com/?utm_campaign=poweredby" target="_blank" rel="noopener">Hugo Blox Builder</a>支持发布——免费<a href="https://github.com/HugoBlox/hugo-blox-builder" target="_blank" rel="noopener">开源</a>网站，为创作者赋能。
+    
+  </p>
+</footer>
+
+    </div>
+    
+  </div>
+
+  
+
+
+<script src="/js/vendor-bundle.min.6782e3f6a4f06ea4766df038c45ecf40.js"></script>
+
+
+
+
+  
+
+  
+  
+
+  
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.7.1/dist/leaflet.min.js" integrity="" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+  
+  <script id="search-hit-fuse-template" type="text/x-template">
+    <div class="search-hit" id="summary-{{key}}">
+      <div class="search-hit-content">
+        <div class="search-hit-name">
+          <a href="{{relpermalink}}">{{title}}</a>
+          <div class="article-metadata search-hit-type">{{type}}</div>
+          <p class="search-hit-description">{{snippet}}</p>
+        </div>
+      </div>
+    </div>
+  </script>
+  
+    <script src="https://cdn.jsdelivr.net/gh/krisk/Fuse@v3.2.1/dist/fuse.min.js" integrity="sha512-o38bmzBGX+hD3JHWUFCDA09btWaqrNmoJ3RXLlrysA7PP01Kgs4UlE4MhelE1v5dJR3+cxlR4qQlotsW7jKsnw==" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/gh/julmot/mark.js@8.11.1/dist/jquery.mark.min.js" integrity="sha512-mhbv5DqBMgrWL+32MmsDOt/OAvqr/cHimk6B8y/bx/xS88MVkYGPiVv2ixKVrkywF2qHplNRUvFsAHUdxZ3Krg==" crossorigin="anonymous"></script>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script id="page-data" type="application/json">{"use_headroom":true}</script>
+
+
+  <script src="/js/wowchemy-headroom.b95a7e109243f29d04930ae8cb49a756.js" type="module"></script>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+<script src="/zh/js/wowchemy.min.d684c3d3183d7164be414b9add15dc52.js"></script>
+
+
+
+  <script src="/js/wowchemy-map.a26e9d2f7238ba5b868384f1c5bc6477.js" type="module"></script>
+
+
+
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        
+        <pre><code></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> 复制
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> 下载
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <script src="/js/wowchemy-publication.9c0e895144aef5a693008b5c5d450147.js" type="module"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
